@@ -7453,7 +7453,7 @@
     "libsdl2-compat": {"depends": ["libc", "libsdl3"], "provides": ["libsdl2", "libsdl2-compat-any"], "source": "feeds/video/libs/sdl2-compat"},
     "libsdl2-image": {"depends": ["libc", "libjpeg", "libpng", "libsdl2", "libtiff", "libwebp"], "provides": ["libsdl2-image-any"], "source": "feeds/video/libs/sdl2-image"},
     "libsdl2-mixer": {"depends": ["libc", "libfluidsynth", "libopusfile", "libsdl2", "libwavpack", "libxmp"], "provides": ["libsdl2-mixer-any"], "source": "feeds/video/libs/sdl2-mixer"},
-    "libsdl3": {"depends": ["alsa-lib", "libc", "libmesa", "libstdcpp", "libudev-zero", "libusb-1.0", "pulseaudio"], "provides": ["libsdl3-any"], "source": "feeds/video/libs/sdl3"},
+    "libsdl3": {"depends": ["alsa-lib", "libc", "libmesa", "libpulse", "libstdcpp", "libudev-zero", "libusb-1.0"], "provides": ["libsdl3-any"], "source": "feeds/video/libs/sdl3"},
     "libsdl3-image": {"depends": ["libc", "libjpeg", "libpng", "libsdl3", "libtiff", "libwebp"], "provides": ["libsdl3-image-any"], "source": "feeds/video/libs/sdl3-image"},
     "libsdl3-mixer": {"depends": ["libc", "libfluidsynth", "libopusfile", "libsdl3", "libwavpack", "libxmp"], "provides": ["libsdl3-mixer-any"], "source": "feeds/video/libs/sdl3-mixer"},
     "libsdl3-tests": {"depends": ["libc", "libffmpeg", "libsdl3"], "provides": ["libsdl3-tests-any"], "source": "feeds/video/libs/sdl3"},

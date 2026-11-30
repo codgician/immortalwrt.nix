@@ -18764,19 +18764,19 @@
   ],
   "feeds/video/frameworks/wayland-protocols": [
    {
-    "file": "wayland-protocols-1.49.tar.xz",
-    "sha256": "ec4c8f74942d6dff7ace8b4ce4764f0ef9ff618a935d974ea77edee2ad240b14",
+    "file": "wayland-protocols-1.50.tar.xz",
+    "sha256": "4460c20cfcf68b994a5ee206ed15fc19ad312f16c96075186e83b0e3f4aa48a5",
     "urls": [
-     "https://gitlab.freedesktop.org/wayland/wayland-protocols/-/releases/1.49/downloads/wayland-protocols-1.49.tar.xz"
+     "https://gitlab.freedesktop.org/wayland/wayland-protocols/-/releases/1.50/downloads/wayland-protocols-1.50.tar.xz"
     ]
    }
   ],
   "feeds/video/frameworks/weston": [
    {
-    "file": "weston-16.0.0.tar.xz",
-    "sha256": "dfb32e2bccabda957b94a8d0ec6075acd18c71c87ebc543ee3e618d294ca0f7f",
+    "file": "weston-16.0.2.tar.xz",
+    "sha256": "49dd87d18cb229384264d2f69cb5a51f14f61a111e9227bfedb91b3ca8c39643",
     "urls": [
-     "https://gitlab.freedesktop.org/wayland/weston/-/releases/16.0.0/downloads/weston-16.0.0.tar.xz"
+     "https://gitlab.freedesktop.org/wayland/weston/-/releases/16.0.2/downloads/weston-16.0.2.tar.xz"
     ]
    }
   ],
@@ -18900,10 +18900,10 @@
   ],
   "feeds/video/libs/harfbuzz": [
    {
-    "file": "harfbuzz-14.3.1.tar.xz",
-    "sha256": "9dae9538aae2ffdf70cec31f2c27bf68e2aaeeae3112688467697d5faf6194f7",
+    "file": "harfbuzz-15.2.0.tar.xz",
+    "sha256": "e2ec49090744383cdbe7df808c1cedaafba06a97be8dc4211fe546ba585f12cb",
     "urls": [
-     "https://github.com/harfbuzz/harfbuzz/releases/download/14.3.1/harfbuzz-14.3.1.tar.xz"
+     "https://github.com/harfbuzz/harfbuzz/releases/download/15.2.0/harfbuzz-15.2.0.tar.xz"
     ]
    }
   ],
@@ -18927,10 +18927,10 @@
   ],
   "feeds/video/libs/libtsm": [
    {
-    "file": "libtsm-4.7.1.tar.gz",
-    "sha256": "40d7f11698f0ce87af8da67a3142ee9f02e2b5d914f8ad83aa080e052fe1ae2b",
+    "file": "libtsm-4.8.0.tar.gz",
+    "sha256": "50811e9e94fc798eb5dcbaff20f81067c942ec47f329f91bbe4caeb35a61ff05",
     "urls": [
-     "https://codeload.github.com/kmscon/libtsm/tar.gz/v4.7.1?/libtsm-4.7.1.tar.gz"
+     "https://codeload.github.com/kmscon/libtsm/tar.gz/v4.8.0?/libtsm-4.8.0.tar.gz"
     ]
    }
   ],
@@ -19037,10 +19037,10 @@
   ],
   "feeds/video/libs/sdl3": [
    {
-    "file": "SDL3-3.4.14.tar.gz",
-    "sha256": "30d4aa2b3037718142b32dffd4e72f917ebb6cc5227150e7bb9c45efb2153aeb",
+    "file": "SDL3-3.4.20.tar.gz",
+    "sha256": "f3bb06f55bed9557227a700af2ea62e49497ebdf58037732a731a5fb3ef8581f",
     "urls": [
-     "https://github.com/libsdl-org/SDL/releases/download/release-3.4.14/SDL3-3.4.14.tar.gz"
+     "https://github.com/libsdl-org/SDL/releases/download/release-3.4.20/SDL3-3.4.20.tar.gz"
     ]
    }
   ],
@@ -19148,10 +19148,10 @@
   ],
   "feeds/video/utils/kmscon": [
    {
-    "file": "kmscon-10.0.3.tar.gz",
-    "sha256": "4a0552d3cd3ba16df4fcff61f2b1431650bcd9e7ecabc03625ce52345b9c95c5",
+    "file": "kmscon-10.1.2.tar.gz",
+    "sha256": "ba683806d517b1dfc9cfbca0e9d5c2653b62d1fbf41918c00fa1d5c837626044",
     "urls": [
-     "https://codeload.github.com/kmscon/kmscon/tar.gz/v10.0.3?/kmscon-10.0.3.tar.gz"
+     "https://codeload.github.com/kmscon/kmscon/tar.gz/v10.1.2?/kmscon-10.1.2.tar.gz"
     ]
    }
   ],
