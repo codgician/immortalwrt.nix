@@ -974,16 +974,16 @@
       }
     }
   },
-  "revision": "r38363-b1088b5661bf",
+  "revision": "r38373-7e9c221aed5a",
   "src": {
     "fetch": {
-      "narHash": "sha256-QNYbG9kbzG7UfwZf6zzTyjflhFIcXSi8wkzjjvLv234=",
+      "narHash": "sha256-kVePp4ZEDQHdZOrCzgFjCOf6JBeR6gyiqS+8cFD5ofs=",
       "owner": "immortalwrt",
       "repo": "immortalwrt",
-      "rev": "b1088b5661bf257b3e89f8537df906a67b8e7289",
+      "rev": "7e9c221aed5a738a24d2665dc80184a84c9ec595",
       "type": "github"
     },
-    "lastModified": 1795488607,
+    "lastModified": 1796280530,
     "ref": "openwrt-25.12"
   },
   "version": "25.12-SNAPSHOT"

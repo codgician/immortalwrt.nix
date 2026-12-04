@@ -1,5 +1,5 @@
 {
-  "revision": "r38363-b1088b5661bf",
+  "revision": "r38373-7e9c221aed5a",
   "configSelects": [
     {"packages": ["grub2", "grub2-bios-setup", "grub2-efi", "grub2-efi-arm", "grub2-efi-loongarch64", "kmod-fs-vfat"], "targets": ["TARGET_armsr", "TARGET_loongarch64", "TARGET_x86"]},
     {"packages": ["kmod-e1000"], "targets": ["TARGET_armsr", "TARGET_x86"]},

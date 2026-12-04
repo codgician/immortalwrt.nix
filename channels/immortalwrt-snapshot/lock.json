@@ -46,10 +46,10 @@
     },
     {
       "fetch": {
-        "narHash": "sha256-+A2KspPNXyXB6Gwd2cokRIrlSQnsHoFYt3UP9I6997o=",
+        "narHash": "sha256-lLAjxZWyqIjpoURTAOlBBWARCxO+dl1+veYC5GyR1io=",
         "owner": "openwrt",
         "repo": "video",
-        "rev": "cad79c97f6aa54949a9a5846a8fb69924bc034e8",
+        "rev": "4616bdc1e5f811e98240ccae387970dcd1f39f8e",
         "type": "github"
       },
       "name": "video",
