@@ -13470,10 +13470,10 @@
   ],
   "feeds/packages/net/rtp2httpd": [
    {
-    "file": "rtp2httpd-3.16.0.tar.gz",
-    "sha256": "83ff812c5b454cf70057bd2b714c891c8650260d4092d6b86629e451fda57d26",
+    "file": "rtp2httpd-3.17.2.tar.gz",
+    "sha256": "ce866091321a0d69dff7e8f7dda5d68be94e901659ed7d2ff4896029c8200ee6",
     "urls": [
-     "https://codeload.github.com/stackia/rtp2httpd/tar.gz/v3.16.0?/rtp2httpd-3.16.0.tar.gz"
+     "https://codeload.github.com/stackia/rtp2httpd/tar.gz/v3.17.2?/rtp2httpd-3.17.2.tar.gz"
     ]
    }
   ],
@@ -23486,5 +23486,5 @@
   "https://sources.openwrt.org",
   "https://mirror2.openwrt.org/sources"
  ],
- "revision": "r43519-73bc086a62f9"
+ "revision": "r43521-de13f504a2b8"
 }

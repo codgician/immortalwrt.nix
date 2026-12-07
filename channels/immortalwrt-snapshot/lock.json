@@ -2,10 +2,10 @@
   "feeds": [
     {
       "fetch": {
-        "narHash": "sha256-BrKQR2cCLSVOmFae2feGCqCXlUTlmQPaW7QDTBtpEBE=",
+        "narHash": "sha256-7scBeYTGubB+7s8CVINi9T2xZTMq43aCvTFvw1NbGdA=",
         "owner": "immortalwrt",
         "repo": "packages",
-        "rev": "7a34fbb3596b47fd6d6438263f2d3d578c8f5c7c",
+        "rev": "0331ea84299560224a3e171eb01822cdbd481d98",
         "type": "github"
       },
       "name": "packages",
@@ -13,10 +13,10 @@
     },
     {
       "fetch": {
-        "narHash": "sha256-1N5WoD/nhmeaUjqCikrjXZxJGsfydDISSuz3Ei96CJM=",
+        "narHash": "sha256-O9QTI34Ke40120fXsQFVZzB+9Mnay8a7fgTFpcOHAuA=",
         "owner": "immortalwrt",
         "repo": "luci",
-        "rev": "6839c87b4da0e8274ab6c0948e688c26447c1547",
+        "rev": "f510ed8fb75c05df11f00b660bf8a45364b56ac6",
         "type": "github"
       },
       "name": "luci",
@@ -68,27 +68,27 @@
         "src": "25.232.42430~52127c8"
       },
       "feeds/luci/applications/luci-app-acl": {
-        "po": "26.324.30275~618fbc9",
-        "src": "26.154.38947~8dd088d"
+        "po": "26.339.71891~79920cc",
+        "src": "26.341.30446~60bc915"
       },
       "feeds/luci/applications/luci-app-acme": {
-        "po": "26.320.59554~2587ea8",
+        "po": "26.339.71891~79920cc",
         "src": "26.034.28144~20e8277"
       },
       "feeds/luci/applications/luci-app-adblock": {
-        "po": "26.320.59554~2587ea8",
-        "src": "26.326.69067~256f696"
+        "po": "26.339.71891~79920cc",
+        "src": "26.336.72806~8906475"
       },
       "feeds/luci/applications/luci-app-adblock-fast": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.339.71891~79920cc",
         "src": "26.200.01623~092aee7"
       },
       "feeds/luci/applications/luci-app-adguardhome": {
-        "po": "26.320.59554~2587ea8",
+        "po": "26.337.54664~de5cc5a",
         "src": "26.083.07222~ada55af"
       },
       "feeds/luci/applications/luci-app-advanced-reboot": {
-        "po": "26.320.59554~2587ea8",
+        "po": "26.339.71891~79920cc",
         "src": "26.167.80091~f851025"
       },
       "feeds/luci/applications/luci-app-airplay2": {
@@ -100,11 +100,11 @@
         "src": "25.272.27379~18cbbf3"
       },
       "feeds/luci/applications/luci-app-antiblock": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.337.54664~de5cc5a",
         "src": "26.248.54994~82966a6"
       },
       "feeds/luci/applications/luci-app-apinger": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.337.54664~de5cc5a",
         "src": "26.325.26189~458f6ec"
       },
       "feeds/luci/applications/luci-app-appfilter": {
@@ -112,7 +112,7 @@
         "src": "26.203.15109~cc320be"
       },
       "feeds/luci/applications/luci-app-aria2": {
-        "po": "26.324.30275~618fbc9",
+        "po": "26.337.54664~de5cc5a",
         "src": "26.261.08411~adc898b"
       },
       "feeds/luci/applications/luci-app-arpbind": {
@@ -120,7 +120,7 @@
         "src": "25.217.47483~63df2f8"
       },
       "feeds/luci/applications/luci-app-attendedsysupgrade": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.339.71891~79920cc",
         "src": "26.223.24468~39dca4a"
       },
       "feeds/luci/applications/luci-app-autoreboot": {
@@ -128,15 +128,15 @@
         "src": "25.218.38818~14ea92e"
       },
       "feeds/luci/applications/luci-app-babeld": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.329.37301~8d1aecd",
         "src": "26.178.83810~4a1dbd9"
       },
       "feeds/luci/applications/luci-app-banip": {
-        "po": "26.325.26828~f372739",
-        "src": "26.324.77019~1da78bd"
+        "po": "26.339.71891~79920cc",
+        "src": "26.336.75499~a04e078"
       },
       "feeds/luci/applications/luci-app-bcp38": {
-        "po": "26.310.60063~9a62efc",
+        "po": "26.329.37301~8d1aecd",
         "src": "26.088.70151~1e23538"
       },
       "feeds/luci/applications/luci-app-bitsrunlogin-go": {
@@ -144,15 +144,15 @@
         "src": "25.218.38818~14ea92e"
       },
       "feeds/luci/applications/luci-app-bmx7": {
-        "po": "26.316.55604~18b646c",
-        "src": "26.201.67232~5890760"
+        "po": "26.337.54664~de5cc5a",
+        "src": "26.337.69683~46906f3"
       },
       "feeds/luci/applications/luci-app-cd8021x": {
         "po": "22.125.19454~a0bd646",
         "src": "25.272.27379~18cbbf3"
       },
       "feeds/luci/applications/luci-app-chrony": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.337.54664~de5cc5a",
         "src": "25.314.75244~2e22430"
       },
       "feeds/luci/applications/luci-app-cifs-mount": {
@@ -160,19 +160,19 @@
         "src": "25.218.38818~14ea92e"
       },
       "feeds/luci/applications/luci-app-clamav": {
-        "po": "26.316.56866~326145c",
+        "po": "26.337.54664~de5cc5a",
         "src": "25.295.80195~0563adb"
       },
       "feeds/luci/applications/luci-app-cloudflared": {
-        "po": "26.316.55604~18b646c",
-        "src": "26.163.23041~0ee9456"
+        "po": "26.339.71891~79920cc",
+        "src": "26.338.61320~5d57d29"
       },
       "feeds/luci/applications/luci-app-commands": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.339.71891~79920cc",
         "src": "26.201.70536~610053f"
       },
       "feeds/luci/applications/luci-app-coovachilli": {
-        "po": "26.324.30275~618fbc9",
+        "po": "26.339.71891~79920cc",
         "src": "24.290.06888~09a1a58"
       },
       "feeds/luci/applications/luci-app-cpufreq": {
@@ -184,11 +184,11 @@
         "src": "25.272.27379~18cbbf3"
       },
       "feeds/luci/applications/luci-app-crowdsec-firewall-bouncer": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.337.54664~de5cc5a",
         "src": "26.034.28144~63299fe"
       },
       "feeds/luci/applications/luci-app-csshnpd": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.337.54664~de5cc5a",
         "src": "25.188.80264~834b5d0"
       },
       "feeds/luci/applications/luci-app-dae": {
@@ -200,11 +200,11 @@
         "src": "26.181.31416~15b34e7"
       },
       "feeds/luci/applications/luci-app-dawn": {
-        "po": "26.325.26828~f372739",
+        "po": "26.339.71891~79920cc",
         "src": "26.315.12416~a7e26c4"
       },
       "feeds/luci/applications/luci-app-ddns": {
-        "po": "26.325.26828~f372739",
+        "po": "26.339.71891~79920cc",
         "src": "26.304.33642~5599f42"
       },
       "feeds/luci/applications/luci-app-ddns-go": {
@@ -220,23 +220,23 @@
         "src": "25.272.27379~18cbbf3"
       },
       "feeds/luci/applications/luci-app-dockerman": {
-        "po": "26.325.26828~f372739",
-        "src": "26.324.46785~3e5c7df"
+        "po": "26.339.71891~79920cc",
+        "src": "26.337.77923~d419987"
       },
       "feeds/luci/applications/luci-app-dufs": {
         "po": "25.148.36235~636f24c",
         "src": "25.218.38818~14ea92e"
       },
       "feeds/luci/applications/luci-app-dump1090": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.337.54664~de5cc5a",
         "src": "24.338.55521~22d4830"
       },
       "feeds/luci/applications/luci-app-email": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.339.71891~79920cc",
         "src": "26.147.46185~958ef14"
       },
       "feeds/luci/applications/luci-app-eoip": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.339.71891~79920cc",
         "src": "26.147.46185~ca2a549"
       },
       "feeds/luci/applications/luci-app-eqos": {
@@ -244,7 +244,7 @@
         "src": "26.052.24447~584852c"
       },
       "feeds/luci/applications/luci-app-example": {
-        "po": "26.324.30275~618fbc9",
+        "po": "26.339.71891~79920cc",
         "src": "26.280.63529~d175293"
       },
       "feeds/luci/applications/luci-app-fancontrol": {
@@ -260,23 +260,23 @@
         "src": "25.257.46572~f0567b4"
       },
       "feeds/luci/applications/luci-app-filemanager": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.337.54664~de5cc5a",
         "src": "26.147.46185~177cf48"
       },
       "feeds/luci/applications/luci-app-firewall": {
-        "po": "26.322.27443~8724b54",
-        "src": "26.153.26146~147f021"
+        "po": "26.341.31641~f510ed8",
+        "src": "26.341.31641~f510ed8"
       },
       "feeds/luci/applications/luci-app-frpc": {
-        "po": "26.325.26828~f372739",
-        "src": "26.255.21994~842f055"
+        "po": "26.340.39259~59a6451",
+        "src": "26.340.39259~59a6451"
       },
       "feeds/luci/applications/luci-app-frps": {
-        "po": "26.325.26828~f372739",
-        "src": "26.255.21994~8961ed5"
+        "po": "26.340.39259~59a6451",
+        "src": "26.340.39259~59a6451"
       },
       "feeds/luci/applications/luci-app-fwknopd": {
-        "po": "26.310.60063~9a62efc",
+        "po": "26.339.71891~79920cc",
         "src": "26.047.05385~b07c683"
       },
       "feeds/luci/applications/luci-app-gost": {
@@ -284,7 +284,7 @@
         "src": "25.218.38818~14ea92e"
       },
       "feeds/luci/applications/luci-app-hd-idle": {
-        "po": "26.237.62487~81765e5",
+        "po": "26.337.54664~de5cc5a",
         "src": "24.348.41976~d94f364"
       },
       "feeds/luci/applications/luci-app-homeproxy": {
@@ -292,7 +292,7 @@
         "src": "26.288.37172~7a64c17"
       },
       "feeds/luci/applications/luci-app-https-dns-proxy": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.337.54664~de5cc5a",
         "src": "26.200.01609~d90ee37"
       },
       "feeds/luci/applications/luci-app-ipsec-vpnd": {
@@ -300,7 +300,7 @@
         "src": "25.218.38818~14ea92e"
       },
       "feeds/luci/applications/luci-app-irqbalance": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.339.71891~79920cc",
         "src": "26.237.54178~13d2926"
       },
       "feeds/luci/applications/luci-app-k3screenctrl": {
@@ -308,51 +308,51 @@
         "src": "25.272.27379~18cbbf3"
       },
       "feeds/luci/applications/luci-app-keepalived": {
-        "po": "26.325.26828~f372739",
-        "src": "26.318.41138~85c7f60"
+        "po": "26.341.28774~925bc56",
+        "src": "26.341.28774~925bc56"
       },
       "feeds/luci/applications/luci-app-ksmbd": {
-        "po": "26.320.59554~2587ea8",
-        "src": "25.340.31413~02a4c75"
+        "po": "26.337.54664~de5cc5a",
+        "src": "26.335.71420~09f75ca"
       },
       "feeds/luci/applications/luci-app-ledtrig-rssi": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.329.37301~8d1aecd",
         "src": "26.047.05385~b07c683"
       },
       "feeds/luci/applications/luci-app-ledtrig-switch": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.329.37301~8d1aecd",
         "src": "26.047.05385~b07c683"
       },
       "feeds/luci/applications/luci-app-ledtrig-usbport": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.329.37301~8d1aecd",
         "src": "26.047.05385~b07c683"
       },
       "feeds/luci/applications/luci-app-librespeed": {
-        "po": "26.301.33231~3b0f7cd",
+        "po": "26.339.71891~79920cc",
         "src": "26.301.33231~3b0f7cd"
       },
       "feeds/luci/applications/luci-app-libreswan": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.339.71891~79920cc",
         "src": "26.047.05385~b07c683"
       },
       "feeds/luci/applications/luci-app-lldpd": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.337.54664~de5cc5a",
         "src": "26.256.49187~22e4e76"
       },
       "feeds/luci/applications/luci-app-lorawan-basicstation": {
-        "po": "26.320.59554~2587ea8",
+        "po": "26.337.54664~de5cc5a",
         "src": "26.047.05385~b07c683"
       },
       "feeds/luci/applications/luci-app-lxc": {
-        "po": "26.316.55604~18b646c",
-        "src": "26.201.70829~c8e1aa4"
+        "po": "26.339.71891~79920cc",
+        "src": "26.337.69683~7e0fa68"
       },
       "feeds/luci/applications/luci-app-microsocks": {
         "po": "25.036.29727~5334cb0",
         "src": "26.100.10353~63fa756"
       },
       "feeds/luci/applications/luci-app-minidlna": {
-        "po": "26.320.59554~2587ea8",
+        "po": "26.339.71891~79920cc",
         "src": "25.017.24408~69ae9ef"
       },
       "feeds/luci/applications/luci-app-modemband": {
@@ -360,7 +360,7 @@
         "src": "24.317.52405~9417288"
       },
       "feeds/luci/applications/luci-app-mosquitto": {
-        "po": "26.324.30275~618fbc9",
+        "po": "26.339.71891~79920cc",
         "src": "26.034.28144~20bc788"
       },
       "feeds/luci/applications/luci-app-msd_lite": {
@@ -372,15 +372,15 @@
         "src": "25.272.27379~18cbbf3"
       },
       "feeds/luci/applications/luci-app-mwan3": {
-        "po": "26.316.56866~326145c",
-        "src": "26.190.71895~a18dc50"
+        "po": "26.339.71891~79920cc",
+        "src": "26.328.53585~ff373d8"
       },
       "feeds/luci/applications/luci-app-n2n": {
         "po": "22.180.82197~ae3b9ec",
         "src": "25.272.27379~18cbbf3"
       },
       "feeds/luci/applications/luci-app-natmap": {
-        "po": "26.310.60063~9a62efc",
+        "po": "26.339.71891~79920cc",
         "src": "26.221.34389~7a1fc28"
       },
       "feeds/luci/applications/luci-app-netdata": {
@@ -388,7 +388,7 @@
         "src": "25.293.47459~e7567cf"
       },
       "feeds/luci/applications/luci-app-nextdns": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.339.71891~79920cc",
         "src": "26.034.28145~cd67192"
       },
       "feeds/luci/applications/luci-app-nfs": {
@@ -404,19 +404,19 @@
         "src": "25.272.27379~18cbbf3"
       },
       "feeds/luci/applications/luci-app-nlbwmon": {
-        "po": "26.320.59554~2587ea8",
-        "src": "26.222.44595~1c70b2b"
+        "po": "26.337.54664~de5cc5a",
+        "src": "26.338.45698~ec9416e"
       },
       "feeds/luci/applications/luci-app-nps": {
         "po": "21.134.64887~548670c",
         "src": "25.272.27379~18cbbf3"
       },
       "feeds/luci/applications/luci-app-nut": {
-        "po": "26.324.30275~618fbc9",
+        "po": "26.339.71891~79920cc",
         "src": "26.248.54896~3319564"
       },
       "feeds/luci/applications/luci-app-ocserv": {
-        "po": "26.324.30275~618fbc9",
+        "po": "26.337.54664~de5cc5a",
         "src": "26.205.35795~96a255d"
       },
       "feeds/luci/applications/luci-app-oled": {
@@ -424,23 +424,23 @@
         "src": "25.272.27379~18cbbf3"
       },
       "feeds/luci/applications/luci-app-olsr": {
-        "po": "26.325.26828~f372739",
-        "src": "26.309.80019~2cd0c0b"
+        "po": "26.339.71891~79920cc",
+        "src": "26.336.73970~cd5895c"
       },
       "feeds/luci/applications/luci-app-olsr-services": {
-        "po": "26.310.60063~9a62efc",
+        "po": "26.337.54664~de5cc5a",
         "src": "26.047.02577~c567bfc"
       },
       "feeds/luci/applications/luci-app-olsr-viz": {
         "po": "26.316.55604~18b646c",
-        "src": "26.047.02577~c567bfc"
+        "src": "26.336.73970~cbee162"
       },
       "feeds/luci/applications/luci-app-omcproxy": {
-        "po": "26.310.60063~9a62efc",
+        "po": "26.339.71891~79920cc",
         "src": "24.339.56439~c4b6cb8"
       },
       "feeds/luci/applications/luci-app-openlist": {
-        "po": "26.324.30275~618fbc9",
+        "po": "26.339.71891~79920cc",
         "src": "26.047.05385~b07c683"
       },
       "feeds/luci/applications/luci-app-openvpn-server": {
@@ -448,7 +448,7 @@
         "src": "25.272.27379~18cbbf3"
       },
       "feeds/luci/applications/luci-app-openwisp": {
-        "po": "26.320.59554~2587ea8",
+        "po": "26.339.71891~79920cc",
         "src": "26.034.28145~b8c380c"
       },
       "feeds/luci/applications/luci-app-oscam": {
@@ -456,24 +456,24 @@
         "src": "25.272.27379~18cbbf3"
       },
       "feeds/luci/applications/luci-app-p910nd": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.339.71891~79920cc",
         "src": "26.070.23192~a973953"
       },
       "feeds/luci/applications/luci-app-package-manager": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.339.71891~79920cc",
         "src": "26.249.67624~9aff465"
       },
       "feeds/luci/applications/luci-app-pagekitec": {
-        "po": "26.310.60063~9a62efc",
+        "po": "26.329.37301~8d1aecd",
         "src": "26.047.05385~b07c683"
       },
       "feeds/luci/applications/luci-app-passwall": {
-        "po": "26.314.85035~86aef7f",
-        "src": "26.328.03276~a3dfc00"
+        "po": "26.335.82254~c5bcd28",
+        "src": "26.335.82254~c5bcd28"
       },
       "feeds/luci/applications/luci-app-pbr": {
-        "po": "26.316.55604~18b646c",
-        "src": "26.200.01616~60f87e5"
+        "po": "26.339.71891~79920cc",
+        "src": "26.336.55978~48f93bd"
       },
       "feeds/luci/applications/luci-app-pppoe-relay": {
         "po": "21.134.64887~548670c",
@@ -484,7 +484,7 @@
         "src": "25.272.27379~18cbbf3"
       },
       "feeds/luci/applications/luci-app-privoxy": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.337.54664~de5cc5a",
         "src": "26.165.23692~f4d0a44"
       },
       "feeds/luci/applications/luci-app-ps3netsrv": {
@@ -496,15 +496,15 @@
         "src": "26.129.12611~06572bb"
       },
       "feeds/luci/applications/luci-app-qos-legacy": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.339.71891~79920cc",
         "src": "26.217.60947~bea787c"
       },
       "feeds/luci/applications/luci-app-qosify": {
-        "po": "26.325.26828~f372739",
+        "po": "26.339.71891~79920cc",
         "src": "26.311.62251~217e71d"
       },
       "feeds/luci/applications/luci-app-radicale3": {
-        "po": "26.324.30275~618fbc9",
+        "po": "26.339.71891~79920cc",
         "src": "26.245.64121~506ca60"
       },
       "feeds/luci/applications/luci-app-ramfree": {
@@ -516,39 +516,39 @@
         "src": "25.272.27379~18cbbf3"
       },
       "feeds/luci/applications/luci-app-rp-pppoe-server": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.337.54664~de5cc5a",
         "src": "25.161.59556~1719a4d"
       },
       "feeds/luci/applications/luci-app-rtp2httpd": {
-        "po": "26.118.13608~2a84422",
-        "src": "26.118.13608~2a84422"
+        "po": "26.341.31007~beb24a0",
+        "src": "26.341.31007~beb24a0"
       },
       "feeds/luci/applications/luci-app-rustdesk-server": {
         "po": "26.077.09060~797bf78",
         "src": "25.218.38818~14ea92e"
       },
       "feeds/luci/applications/luci-app-samba4": {
-        "po": "26.320.59554~2587ea8",
-        "src": "26.180.11865~972e2dc"
+        "po": "26.339.71891~79920cc",
+        "src": "26.341.31641~f510ed8"
       },
       "feeds/luci/applications/luci-app-scutclient": {
         "po": "0",
         "src": "25.272.27379~18cbbf3"
       },
       "feeds/luci/applications/luci-app-ser2net": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.337.54664~de5cc5a",
         "src": "24.338.55521~22d4830"
       },
       "feeds/luci/applications/luci-app-sfp-info": {
-        "po": "26.316.55604~18b646c",
-        "src": "26.231.21336~77dad3f"
+        "po": "26.337.54664~de5cc5a",
+        "src": "26.335.43354~8a3611e"
       },
       "feeds/luci/applications/luci-app-shunt": {
-        "po": "26.325.26828~f372739",
-        "src": "26.314.68308~c833f9b"
+        "po": "26.337.54664~de5cc5a",
+        "src": "26.337.72783~29ddea0"
       },
       "feeds/luci/applications/luci-app-smartdns": {
-        "po": "26.322.27443~8724b54",
+        "po": "26.341.31641~f510ed8",
         "src": "26.161.28904~eef854a"
       },
       "feeds/luci/applications/luci-app-sms-tool-js": {
@@ -556,11 +556,11 @@
         "src": "25.232.42518~1a13678"
       },
       "feeds/luci/applications/luci-app-snmpd": {
-        "po": "26.316.55604~18b646c",
-        "src": "26.220.05649~d404b02"
+        "po": "26.339.71891~79920cc",
+        "src": "26.335.68773~3aed252"
       },
       "feeds/luci/applications/luci-app-softether": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.329.37301~8d1aecd",
         "src": "24.148.86114~27fc389"
       },
       "feeds/luci/applications/luci-app-softethervpn": {
@@ -572,24 +572,24 @@
         "src": "26.100.10353~63fa756"
       },
       "feeds/luci/applications/luci-app-sqm": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.339.71891~79920cc",
         "src": "26.215.35902~6876211"
       },
       "feeds/luci/applications/luci-app-squid": {
-        "po": "26.320.59554~2587ea8",
+        "po": "26.337.54664~de5cc5a",
         "src": "25.060.22463~56e0867"
       },
       "feeds/luci/applications/luci-app-sshtunnel": {
-        "po": "26.320.59554~2587ea8",
+        "po": "26.339.71891~79920cc",
         "src": "26.051.10564~c25c0be"
       },
       "feeds/luci/applications/luci-app-statistics": {
-        "po": "26.324.30275~618fbc9",
+        "po": "26.339.71891~79920cc",
         "src": "26.205.35795~96a255d"
       },
       "feeds/luci/applications/luci-app-strongswan-swanctl": {
-        "po": "26.325.26828~f372739",
-        "src": "26.303.30762~41b036f"
+        "po": "26.339.71891~79920cc",
+        "src": "26.334.26482~0ffca88"
       },
       "feeds/luci/applications/luci-app-syncdial": {
         "po": "0",
@@ -604,7 +604,7 @@
         "src": "25.218.38818~14ea92e"
       },
       "feeds/luci/applications/luci-app-tailscale-community": {
-        "po": "26.325.26828~f372739",
+        "po": "26.337.54664~de5cc5a",
         "src": "26.320.49761~f2135d6"
       },
       "feeds/luci/applications/luci-app-timewol": {
@@ -612,23 +612,23 @@
         "src": "25.272.27379~18cbbf3"
       },
       "feeds/luci/applications/luci-app-tinyproxy": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.339.71891~79920cc",
         "src": "25.338.04327~a9341c4"
       },
       "feeds/luci/applications/luci-app-tor": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.337.54664~de5cc5a",
         "src": "24.338.55521~22d4830"
       },
       "feeds/luci/applications/luci-app-transmission": {
-        "po": "26.324.30275~618fbc9",
+        "po": "26.337.54664~de5cc5a",
         "src": "26.039.34916~440f60d"
       },
       "feeds/luci/applications/luci-app-travelmate": {
-        "po": "26.325.26828~f372739",
-        "src": "26.320.75945~57126be"
+        "po": "26.339.71891~79920cc",
+        "src": "26.336.64606~69a3d3c"
       },
       "feeds/luci/applications/luci-app-ttyd": {
-        "po": "26.324.30275~618fbc9",
+        "po": "26.337.54664~de5cc5a",
         "src": "26.039.34916~440f60d"
       },
       "feeds/luci/applications/luci-app-ua2f": {
@@ -636,11 +636,11 @@
         "src": "25.218.38818~14ea92e"
       },
       "feeds/luci/applications/luci-app-udpxy": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.339.71891~79920cc",
         "src": "26.050.30115~1d7c3e5"
       },
       "feeds/luci/applications/luci-app-uhttpd": {
-        "po": "26.325.26828~f372739",
+        "po": "26.337.54664~de5cc5a",
         "src": "26.314.24545~a7614a6"
       },
       "feeds/luci/applications/luci-app-unblockneteasemusic": {
@@ -648,11 +648,11 @@
         "src": "26.293.27844~6dafdfc"
       },
       "feeds/luci/applications/luci-app-unbound": {
-        "po": "26.325.26828~f372739",
-        "src": "26.308.28877~1881281"
+        "po": "26.339.71891~79920cc",
+        "src": "26.336.73970~34bbdaa"
       },
       "feeds/luci/applications/luci-app-upnp": {
-        "po": "26.322.27443~8724b54",
+        "po": "26.341.31641~f510ed8",
         "src": "26.215.35902~fe9534b"
       },
       "feeds/luci/applications/luci-app-usb-printer": {
@@ -660,15 +660,15 @@
         "src": "25.272.27379~18cbbf3"
       },
       "feeds/luci/applications/luci-app-usteer": {
-        "po": "26.325.26828~f372739",
+        "po": "26.337.54664~de5cc5a",
         "src": "26.312.47156~4a3d16e"
       },
       "feeds/luci/applications/luci-app-ustreamer": {
-        "po": "26.324.30275~618fbc9",
+        "po": "26.339.71891~79920cc",
         "src": "26.064.01456~1c35eec"
       },
       "feeds/luci/applications/luci-app-v2raya": {
-        "po": "26.322.27443~8724b54",
+        "po": "26.341.31641~f510ed8",
         "src": "25.163.60953~ae5d91d"
       },
       "feeds/luci/applications/luci-app-vlmcsd": {
@@ -676,7 +676,7 @@
         "src": "25.218.38818~14ea92e"
       },
       "feeds/luci/applications/luci-app-vnstat2": {
-        "po": "26.310.60063~9a62efc",
+        "po": "26.337.54664~de5cc5a",
         "src": "26.147.46187~4a1a6bd"
       },
       "feeds/luci/applications/luci-app-vsftpd": {
@@ -684,7 +684,7 @@
         "src": "25.272.27379~18cbbf3"
       },
       "feeds/luci/applications/luci-app-watchcat": {
-        "po": "26.320.59554~2587ea8",
+        "po": "26.339.71891~79920cc",
         "src": "25.343.62322~4c4b5c3"
       },
       "feeds/luci/applications/luci-app-wechatpush": {
@@ -692,27 +692,27 @@
         "src": "26.275.44790~5fc1fac"
       },
       "feeds/luci/applications/luci-app-weechat": {
-        "po": "26.278.48779~a29ca05",
+        "po": "26.339.71891~79920cc",
         "src": "26.278.48779~a29ca05"
       },
       "feeds/luci/applications/luci-app-wifihistory": {
-        "po": "26.320.59554~2587ea8",
+        "po": "26.339.71891~79920cc",
         "src": "26.315.62160~6fdd52e"
       },
       "feeds/luci/applications/luci-app-wifischedule": {
-        "po": "26.320.59554~2587ea8",
+        "po": "26.337.54664~de5cc5a",
         "src": "26.220.05359~b702d11"
       },
       "feeds/luci/applications/luci-app-wol": {
-        "po": "26.324.30275~618fbc9",
+        "po": "26.339.71891~79920cc",
         "src": "26.147.46186~7e0faa8"
       },
       "feeds/luci/applications/luci-app-xfrpc": {
-        "po": "26.320.59554~2587ea8",
+        "po": "26.339.71891~79920cc",
         "src": "24.338.55521~22d4830"
       },
       "feeds/luci/applications/luci-app-xinetd": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.339.71891~79920cc",
         "src": "25.078.43276~da878da"
       },
       "feeds/luci/applications/luci-app-xlnetacc": {
@@ -792,8 +792,8 @@
         "src": "26.047.02577~fbaa2c6"
       },
       "feeds/luci/modules/luci-base": {
-        "po": "26.328.10257~6839c87",
-        "src": "26.328.10257~6839c87"
+        "po": "26.341.31641~f510ed8",
+        "src": "26.341.31641~f510ed8"
       },
       "feeds/luci/modules/luci-compat": {
         "po": "0",
@@ -801,35 +801,35 @@
       },
       "feeds/luci/modules/luci-lua-runtime": {
         "po": "0",
-        "src": "26.322.27443~8724b54"
+        "src": "26.341.31641~f510ed8"
       },
       "feeds/luci/modules/luci-mod-admin-full": {
         "po": "0",
         "src": "19.253.48496~3f93650"
       },
       "feeds/luci/modules/luci-mod-battstatus": {
-        "po": "26.228.63810~870f252",
+        "po": "26.337.54664~de5cc5a",
         "src": "26.153.26146~147f021"
       },
       "feeds/luci/modules/luci-mod-dashboard": {
-        "po": "26.325.26828~f372739",
-        "src": "26.326.23302~f7675c0"
+        "po": "26.339.71891~79920cc",
+        "src": "26.339.54826~4568120"
       },
       "feeds/luci/modules/luci-mod-dsl": {
-        "po": "26.316.55604~18b646c",
+        "po": "26.339.71891~79920cc",
         "src": "26.249.67624~9aff465"
       },
       "feeds/luci/modules/luci-mod-network": {
         "po": "0",
-        "src": "26.328.10257~6839c87"
+        "src": "26.341.31641~f510ed8"
       },
       "feeds/luci/modules/luci-mod-status": {
         "po": "0",
-        "src": "26.261.08411~adc898b"
+        "src": "26.341.31641~f510ed8"
       },
       "feeds/luci/modules/luci-mod-system": {
         "po": "0",
-        "src": "26.322.27443~8724b54"
+        "src": "26.341.31641~f510ed8"
       },
       "feeds/luci/plugins/luci-plugin-2fa": {
         "po": "26.097.50458~b1450ce",
@@ -837,7 +837,7 @@
       },
       "feeds/luci/plugins/luci-plugin-auth-example": {
         "po": "0",
-        "src": "26.099.46298~1d31435"
+        "src": "26.336.73970~9502b8e"
       },
       "feeds/luci/plugins/luci-plugin-csp": {
         "po": "0",
@@ -953,7 +953,7 @@
       },
       "feeds/luci/protocols/luci-proto-wireguard": {
         "po": "0",
-        "src": "26.284.22796~1a36248"
+        "src": "26.337.60841~64e92f1"
       },
       "feeds/luci/protocols/luci-proto-xfrm": {
         "po": "0",
@@ -964,33 +964,33 @@
         "src": "26.147.46187~b5e99ae"
       },
       "feeds/luci/themes/luci-theme-argon": {
-        "po": "26.321.34033~a6adca3",
-        "src": "26.321.34033~a6adca3"
+        "po": "26.341.31159~57e2465",
+        "src": "26.341.31159~57e2465"
       },
       "feeds/luci/themes/luci-theme-bootstrap": {
         "po": "0",
-        "src": "26.323.62521~848c695"
+        "src": "26.331.57947~8de84c5"
       },
       "feeds/luci/themes/luci-theme-footstrap": {
         "po": "26.325.26828~f372739",
-        "src": "26.323.27643~1854572"
+        "src": "26.337.54635~1e437cf"
       },
       "feeds/luci/themes/luci-theme-material": {
         "po": "0",
-        "src": "26.257.63024~4e23ae5"
+        "src": "26.331.57947~8de84c5"
       }
     }
   },
-  "revision": "r43519-73bc086a62f9",
+  "revision": "r43521-de13f504a2b8",
   "src": {
     "fetch": {
-      "narHash": "sha256-ayptitYFAN11/EdN+tG8l/Dnv9EwNDhPqG3s8H8Jk6I=",
+      "narHash": "sha256-AXPCFUgELxd8+z77NbBgu+gUu9Wl1I2vVHHvI47Qa2E=",
       "owner": "immortalwrt",
       "repo": "immortalwrt",
-      "rev": "73bc086a62f951d96e5d7404f04c4d73e141cad2",
+      "rev": "de13f504a2b85ec5e357cc13e1d98b04298373ff",
       "type": "github"
     },
-    "lastModified": 1795501756,
+    "lastModified": 1795563657,
     "ref": "master"
   },
   "version": "SNAPSHOT"
