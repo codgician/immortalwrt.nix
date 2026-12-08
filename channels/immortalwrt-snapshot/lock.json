@@ -57,7 +57,7 @@
     }
   ],
   "packageVersions": {
-    "baseFilesRelease": "1966",
+    "baseFilesRelease": "1973",
     "luci": {
       "feeds/luci/applications/luci-app-3cat": {
         "po": "25.165.47678~2fcc26e",
@@ -981,16 +981,16 @@
       }
     }
   },
-  "revision": "r43521-de13f504a2b8",
+  "revision": "r43928-aea2f22457dd",
   "src": {
     "fetch": {
-      "narHash": "sha256-AXPCFUgELxd8+z77NbBgu+gUu9Wl1I2vVHHvI47Qa2E=",
+      "narHash": "sha256-/oJctW3NxPIqgsiPSX8AUD7Uq35dN28tZY5SIIfNUgo=",
       "owner": "immortalwrt",
       "repo": "immortalwrt",
-      "rev": "de13f504a2b85ec5e357cc13e1d98b04298373ff",
+      "rev": "aea2f22457dddef7af401bf81397af40d66d53fa",
       "type": "github"
     },
-    "lastModified": 1795563657,
+    "lastModified": 1796714293,
     "ref": "master"
   },
   "version": "SNAPSHOT"

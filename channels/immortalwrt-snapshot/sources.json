@@ -408,20 +408,20 @@
   ],
   "feeds/packages/devel/gcc": [
    {
-    "file": "gcc-14.4.0.tar.xz",
-    "sha256": "752b6f567beac83159c77a7680b1316bdd784738bff9a9d070112c09da90f6d9",
+    "file": "gcc-15.3.0.tar.xz",
+    "sha256": "fa59c1beef8995f27c4d71c1df227587189315d3e6faff1bb4306e61b0c530eb",
     "urls": [
-     "https://mirrors.tencent.com/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirrors.aliyun.com/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirrors.tuna.tsinghua.edu.cn/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirrors.ustc.edu.cn/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://ftpmirror.gnu.org/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirror.csclub.uwaterloo.ca/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirror.netcologne.de/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://www.nic.funet.fi/pub/gnu/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirror.navercorp.com/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirrors.rit.edu/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://ftp.gnu.org/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz"
+     "https://mirrors.tencent.com/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirrors.aliyun.com/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirrors.tuna.tsinghua.edu.cn/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirrors.ustc.edu.cn/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://ftpmirror.gnu.org/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirror.csclub.uwaterloo.ca/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirror.netcologne.de/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://www.nic.funet.fi/pub/gnu/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirror.navercorp.com/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirrors.rit.edu/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://ftp.gnu.org/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz"
     ]
    },
    {
@@ -19799,13 +19799,13 @@
   ],
   "package/boot/uboot-sunxi": [
    {
-    "file": "u-boot-2026.04.tar.bz2",
-    "sha256": "ac7c04b8b7004923b00a4e5d6699c5df4d21233bac9fda690d8cfbc209fff2fd",
+    "file": "u-boot-2026.10.tar.bz2",
+    "sha256": "3f856da3cbbc93af51ff95fde18588a348b4a26723b01d9841e999d988481015",
     "urls": [
-     "https://git.u-boot-project.org/u-boot/u-boot/-/releases/v2026.04/downloads/u-boot-2026.04.tar.bz2",
-     "https://mirror.cyberbits.eu/u-boot/u-boot-2026.04.tar.bz2",
-     "https://ftp.denx.de/pub/u-boot/u-boot-2026.04.tar.bz2",
-     "ftp://ftp.denx.de/pub/u-boot/u-boot-2026.04.tar.bz2"
+     "https://git.u-boot-project.org/u-boot/u-boot/-/releases/v2026.10/downloads/u-boot-2026.10.tar.bz2",
+     "https://mirror.cyberbits.eu/u-boot/u-boot-2026.10.tar.bz2",
+     "https://ftp.denx.de/pub/u-boot/u-boot-2026.10.tar.bz2",
+     "ftp://ftp.denx.de/pub/u-boot/u-boot-2026.10.tar.bz2"
     ]
    }
   ],
@@ -19934,10 +19934,10 @@
   ],
   "package/devel/valgrind": [
    {
-    "file": "valgrind-3.26.0.tar.bz2",
-    "sha256": "8d54c717029106f1644aadaf802ab9692e53d93dd015cbd19e74190eba616bd7",
+    "file": "valgrind-3.28.0.tar.bz2",
+    "sha256": "9f7a18d128f05d3a80fea53e6953f34aad7200a425ceaee46099a8a798a7dd9c",
     "urls": [
-     "https://sourceware.org/pub/valgrind/valgrind-3.26.0.tar.bz2"
+     "https://sourceware.org/pub/valgrind/valgrind-3.28.0.tar.bz2"
     ]
    }
   ],
@@ -20265,14 +20265,14 @@
   ],
   "package/firmware/linux-firmware": [
    {
-    "file": "linux-firmware-20261019.tar.xz",
-    "sha256": "a10d1ab5baf2c74ba92e8c7cf313e691696c26bddfa6df00db795e48d70cd4ca",
+    "file": "linux-firmware-20261124.tar.xz",
+    "sha256": "2cabe10253005f55bf4bbc0ebb25c0964d66f7c4121ffa47853ff1e70ea1aa54",
     "urls": [
-     "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/firmware/linux-firmware-20261019.tar.xz",
-     "https://mirror.nju.edu.cn/kernel.org/linux/kernel/firmware/linux-firmware-20261019.tar.xz",
-     "https://cdn.kernel.org/pub/linux/kernel/firmware/linux-firmware-20261019.tar.xz",
-     "https://mirrors.mit.edu/kernel/linux/kernel/firmware/linux-firmware-20261019.tar.xz",
-     "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/firmware/linux-firmware-20261019.tar.xz"
+     "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/firmware/linux-firmware-20261124.tar.xz",
+     "https://mirror.nju.edu.cn/kernel.org/linux/kernel/firmware/linux-firmware-20261124.tar.xz",
+     "https://cdn.kernel.org/pub/linux/kernel/firmware/linux-firmware-20261124.tar.xz",
+     "https://mirrors.mit.edu/kernel/linux/kernel/firmware/linux-firmware-20261124.tar.xz",
+     "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/firmware/linux-firmware-20261124.tar.xz"
     ]
    }
   ],
@@ -20416,19 +20416,19 @@
   ],
   "package/kernel/bpf-headers": [
    {
-    "file": "linux-6.18.60.tar.xz",
-    "sha256": "3c2f44ef6acc021a7ad444d9a2e6ec1ef488ff09368793d0004a6080f69d621e",
+    "file": "linux-6.18.66.tar.xz",
+    "sha256": "ec20b4abccab56c0656ae93aa869d650b3436edb6a88cf557b66fb44911811a9",
     "urls": [
-     "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.18.60.tar.xz",
-     "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.18.60.tar.xz",
-     "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.60.tar.xz",
-     "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/linux-6.18.60.tar.xz",
-     "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/linux-6.18.60.tar.xz",
-     "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.18.60/linux-6.18.60.tar.xz",
-     "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.18.60/linux-6.18.60.tar.xz",
-     "https://cdn.kernel.org/pub/linux/kernel/v6.x/longterm/v6.18.60/linux-6.18.60.tar.xz",
-     "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/longterm/v6.18.60/linux-6.18.60.tar.xz",
-     "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/longterm/v6.18.60/linux-6.18.60.tar.xz"
+     "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.18.66.tar.xz",
+     "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.18.66.tar.xz",
+     "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.xz",
+     "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/linux-6.18.66.tar.xz",
+     "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.xz",
+     "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.18.66/linux-6.18.66.tar.xz",
+     "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.18.66/linux-6.18.66.tar.xz",
+     "https://cdn.kernel.org/pub/linux/kernel/v6.x/longterm/v6.18.66/linux-6.18.66.tar.xz",
+     "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/longterm/v6.18.66/linux-6.18.66.tar.xz",
+     "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/longterm/v6.18.66/linux-6.18.66.tar.xz"
     ]
    }
   ],
@@ -20556,11 +20556,6 @@
    {
     "file": "broadcom-wl-4.150.10.5.tar.bz2",
     "sha256": "a9f4e276a4d8d3a1cd0f2eb87080ae89b77f0a7140f06d4e9e2135fc44fdd533",
-    "urls": []
-   },
-   {
-    "file": "broadcom-wl-5.100.138.tar.bz2",
-    "sha256": "f1e7067aac5b62b67b8b6e4c517990277804339ac16065eb13c731ff909ae46f",
     "urls": []
    }
   ],
@@ -21029,14 +21024,14 @@
   ],
   "package/libs/libubox": [
    {
-    "file": "libubox-2026.11.03~a396f38a.tar.zst",
+    "file": "libubox-2026.11.27~18441876.tar.zst",
     "git": {
-     "rev": "a396f38a8568a1d670c240465cd8d24fdfdf6463",
-     "subdir": "libubox-2026.11.03~a396f38a",
+     "rev": "184418767364cacbab01525b533a8717d5e117e1",
+     "subdir": "libubox-2026.11.27~18441876",
      "submodules": [],
      "url": "https://git.openwrt.org/project/libubox.git"
     },
-    "sha256": "398874b0063c7cfce2dd53953dd1dc076675539e05d1d5f6e3da541c8081b8f8"
+    "sha256": "b15dc54edfd8451eae3cc64f17b58c0a534d02fcf0fdc40b885a92b86cc36702"
    }
   ],
   "package/libs/libunistring": [
@@ -21215,14 +21210,14 @@
   ],
   "package/libs/uclient": [
    {
-    "file": "uclient-2026.06.07~daad21fa.tar.zst",
+    "file": "uclient-2026.11.27~bdfafcd6.tar.zst",
     "git": {
-     "rev": "daad21fa2c17cae54d37149bf27bb3dd78e50a3f",
-     "subdir": "uclient-2026.06.07~daad21fa",
+     "rev": "bdfafcd6f3004b8654575a0a06718904f6ae52b1",
+     "subdir": "uclient-2026.11.27~bdfafcd6",
      "submodules": [],
      "url": "https://git.openwrt.org/project/uclient.git"
     },
-    "sha256": "35c51545ee092b816249799d283838ffba904292636c495818d864c56b554fe0"
+    "sha256": "97449239dfd31eb26ff73287bdd699bd9abdd7331d989ec8f04bf2831b9fe866"
    }
   ],
   "package/libs/udebug": [
@@ -21337,14 +21332,14 @@
   ],
   "package/network/config/netifd": [
    {
-    "file": "netifd-2026.10.28~a1e39a45.tar.zst",
+    "file": "netifd-2026.11.23~bd6f4d48.tar.zst",
     "git": {
-     "rev": "a1e39a458f9601100ee6bf91b0d6800688cf6a5b",
-     "subdir": "netifd-2026.10.28~a1e39a45",
+     "rev": "bd6f4d48123b8056edbe93819bd398d52035cc7e",
+     "subdir": "netifd-2026.11.23~bd6f4d48",
      "submodules": [],
      "url": "https://git.openwrt.org/project/netifd.git"
     },
-    "sha256": "429cc96bf0d8e5a5ddfd50fe9f59bd699de914229f6fd8f2ee93bfd99d1f7afe"
+    "sha256": "2bc7af9cd5f1496d7a1cbb261d73799e74c6c04d5793dc890d0d623a708afde3"
    }
   ],
   "package/network/config/qosify": [
@@ -21456,14 +21451,14 @@
   ],
   "package/network/services/odhcpd": [
    {
-    "file": "odhcpd-2026.11.17~4580970d.tar.zst",
+    "file": "odhcpd-2026.12.05~d9dd1aa8.tar.zst",
     "git": {
-     "rev": "4580970dabfb289de57fe5297c0be6f578bb30d2",
-     "subdir": "odhcpd-2026.11.17~4580970d",
+     "rev": "d9dd1aa8a754e434cda67ce6bf6f09d0869ecb08",
+     "subdir": "odhcpd-2026.12.05~d9dd1aa8",
      "submodules": [],
      "url": "https://git.openwrt.org/project/odhcpd.git"
     },
-    "sha256": "371e6095b29f752c30dde0eaabe22f84c2c6cbd5b274bd24d1b0c41b58881704"
+    "sha256": "a37b93f6375a4eda44f09f61643996b6d425dc8681e3c2f3d26d213856811413"
    }
   ],
   "package/network/services/omcproxy": [
@@ -21525,14 +21520,14 @@
   ],
   "package/network/services/unetd": [
    {
-    "file": "unetd-2026.05.22~090abf9a.tar.zst",
+    "file": "unetd-2026.12.03~d8d6148c.tar.zst",
     "git": {
-     "rev": "090abf9a55211cc076d22d2a9d3699ee1374850c",
-     "subdir": "unetd-2026.05.22~090abf9a",
+     "rev": "d8d6148c269274a9c7cb257abc3807967a007351",
+     "subdir": "unetd-2026.12.03~d8d6148c",
      "submodules": [],
      "url": "https://git.openwrt.org/project/unetd.git"
     },
-    "sha256": "60516c3104ad5fd0ed0811bf835df62f385cd1d05ed45c2aa2d0639285fdabb3"
+    "sha256": "a341095f33bda073b9f453cad543ec16666425a9ae3063548c699ee908a6cee8"
    }
   ],
   "package/network/services/ustp": [
@@ -21672,14 +21667,14 @@
   ],
   "package/network/utils/iwinfo": [
    {
-    "file": "libiwinfo-2026.05.26~66bdd1a0.tar.zst",
+    "file": "libiwinfo-2026.11.28~c67b30a5.tar.zst",
     "git": {
-     "rev": "66bdd1a071895d91babc9b9228bb84626bbce226",
-     "subdir": "libiwinfo-2026.05.26~66bdd1a0",
+     "rev": "c67b30a5bcc2c57ba2d7c6ade3b45f63a562fe10",
+     "subdir": "libiwinfo-2026.11.28~c67b30a5",
      "submodules": [],
      "url": "https://git.openwrt.org/project/iwinfo.git"
     },
-    "sha256": "e58dab2e33c52b0c217134e81b3ba5376b7a3b57dc1885edf62826573d9f6292"
+    "sha256": "4b14c2df1e273acf187558ac847a7327da7a1be895b685c04adb9dcaf44ae7cf"
    }
   ],
   "package/network/utils/layerscape/restool": [
@@ -21810,14 +21805,14 @@
   ],
   "package/system/fstools": [
    {
-    "file": "fstools-2026.11.07~5e371ecf.tar.zst",
+    "file": "fstools-2026.11.28~b5f65a44.tar.zst",
     "git": {
-     "rev": "5e371ecfa7f6289db816b6ce07da5a039fb0a5c8",
-     "subdir": "fstools-2026.11.07~5e371ecf",
+     "rev": "b5f65a44b78bb0e7af8819d0f1ebacb2137fce3c",
+     "subdir": "fstools-2026.11.28~b5f65a44",
      "submodules": [],
      "url": "https://git.openwrt.org/project/fstools.git"
     },
-    "sha256": "c3a5d979015f5393ad6f29052f8bbfc1ab6bef2817bc9505340cd3ae0e087dbb"
+    "sha256": "56c57b11f71c58995a1f0295d81e90d3d073d38ca21d51af2cdd10de681ac02b"
    }
   ],
   "package/system/fwtool": [
@@ -21936,14 +21931,14 @@
   ],
   "package/system/ubus": [
    {
-    "file": "ubus-2026.10.28~db20eff5.tar.zst",
+    "file": "ubus-2026.11.23~faa929a7.tar.zst",
     "git": {
-     "rev": "db20eff5535fe3126c05dc0edc029caf0e82fe10",
-     "subdir": "ubus-2026.10.28~db20eff5",
+     "rev": "faa929a7e720815e972768ce1bb04c4e572a1332",
+     "subdir": "ubus-2026.11.23~faa929a7",
      "submodules": [],
      "url": "https://git.openwrt.org/project/ubus.git"
     },
-    "sha256": "6c877039f5e57429c964848332636439ed1b34b2e9445e51c5ec8e290dab8d0a"
+    "sha256": "262fda4523758804dafd23f8d584ebd7a92d0182b2195dc9c26ce7912efb66ca"
    }
   ],
   "package/system/ucert": [
@@ -22020,14 +22015,14 @@
   ],
   "package/utils/bcm27xx-utils": [
    {
-    "file": "bcm27xx-utils-2026.09.17.tar.zst",
+    "file": "bcm27xx-utils-2026.11.16.tar.zst",
     "git": {
-     "rev": "ebc4a56bac3a896d5c14e56fe27dcd6cb36dd373",
-     "subdir": "bcm27xx-utils-2026.09.17",
+     "rev": "7e9cdb55b7d782231c0d827151d2a5620ae0255c",
+     "subdir": "bcm27xx-utils-2026.11.16",
      "submodules": [],
      "url": "https://github.com/raspberrypi/utils.git"
     },
-    "sha256": "e5c6c22bb0fbb450cebaf72622c9453d31f25f215cb59c89898c2cf725ebb2a7"
+    "sha256": "8959b292b12cf4bc30f3451a86aa003d34df727804497b8503eee8c0c6c1298a"
    }
   ],
   "package/utils/bsdiff": [
@@ -22377,58 +22372,58 @@
   ],
   "toolchain/gcc/final": [
    {
-    "file": "gcc-14.4.0.tar.xz",
-    "sha256": "752b6f567beac83159c77a7680b1316bdd784738bff9a9d070112c09da90f6d9",
+    "file": "gcc-15.3.0.tar.xz",
+    "sha256": "fa59c1beef8995f27c4d71c1df227587189315d3e6faff1bb4306e61b0c530eb",
     "urls": [
-     "https://mirrors.tencent.com/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirrors.aliyun.com/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirrors.tuna.tsinghua.edu.cn/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirrors.ustc.edu.cn/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://ftpmirror.gnu.org/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirror.csclub.uwaterloo.ca/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirror.netcologne.de/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://www.nic.funet.fi/pub/gnu/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirror.navercorp.com/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirrors.rit.edu/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://ftp.gnu.org/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz"
+     "https://mirrors.tencent.com/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirrors.aliyun.com/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirrors.tuna.tsinghua.edu.cn/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirrors.ustc.edu.cn/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://ftpmirror.gnu.org/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirror.csclub.uwaterloo.ca/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirror.netcologne.de/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://www.nic.funet.fi/pub/gnu/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirror.navercorp.com/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirrors.rit.edu/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://ftp.gnu.org/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz"
     ]
    }
   ],
   "toolchain/gcc/initial": [
    {
-    "file": "gcc-14.4.0.tar.xz",
-    "sha256": "752b6f567beac83159c77a7680b1316bdd784738bff9a9d070112c09da90f6d9",
+    "file": "gcc-15.3.0.tar.xz",
+    "sha256": "fa59c1beef8995f27c4d71c1df227587189315d3e6faff1bb4306e61b0c530eb",
     "urls": [
-     "https://mirrors.tencent.com/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirrors.aliyun.com/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirrors.tuna.tsinghua.edu.cn/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirrors.ustc.edu.cn/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://ftpmirror.gnu.org/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirror.csclub.uwaterloo.ca/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirror.netcologne.de/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://www.nic.funet.fi/pub/gnu/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirror.navercorp.com/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirrors.rit.edu/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://ftp.gnu.org/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz"
+     "https://mirrors.tencent.com/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirrors.aliyun.com/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirrors.tuna.tsinghua.edu.cn/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirrors.ustc.edu.cn/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://ftpmirror.gnu.org/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirror.csclub.uwaterloo.ca/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirror.netcologne.de/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://www.nic.funet.fi/pub/gnu/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirror.navercorp.com/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirrors.rit.edu/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://ftp.gnu.org/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz"
     ]
    }
   ],
   "toolchain/gcc/minimal": [
    {
-    "file": "gcc-14.4.0.tar.xz",
-    "sha256": "752b6f567beac83159c77a7680b1316bdd784738bff9a9d070112c09da90f6d9",
+    "file": "gcc-15.3.0.tar.xz",
+    "sha256": "fa59c1beef8995f27c4d71c1df227587189315d3e6faff1bb4306e61b0c530eb",
     "urls": [
-     "https://mirrors.tencent.com/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirrors.aliyun.com/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirrors.tuna.tsinghua.edu.cn/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirrors.ustc.edu.cn/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://ftpmirror.gnu.org/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirror.csclub.uwaterloo.ca/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirror.netcologne.de/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://www.nic.funet.fi/pub/gnu/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirror.navercorp.com/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://mirrors.rit.edu/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz",
-     "https://ftp.gnu.org/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz"
+     "https://mirrors.tencent.com/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirrors.aliyun.com/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirrors.tuna.tsinghua.edu.cn/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirrors.ustc.edu.cn/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://ftpmirror.gnu.org/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirror.csclub.uwaterloo.ca/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirror.netcologne.de/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://www.nic.funet.fi/pub/gnu/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirror.navercorp.com/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://mirrors.rit.edu/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz",
+     "https://ftp.gnu.org/gnu/gcc/gcc-15.3.0/gcc-15.3.0.tar.xz"
     ]
    }
   ],
@@ -22453,43 +22448,43 @@
   ],
   "toolchain/glibc": [
    {
-    "file": "glibc-2.43-4070d808bea1c077eb7e7d52b52b91cae98205d5.tar.zst",
+    "file": "glibc-2.44-049ee6efc26ad8919ff497ef1906878d02c2ff80.tar.zst",
     "git": {
-     "rev": "4070d808bea1c077eb7e7d52b52b91cae98205d5",
-     "subdir": "glibc-2.43",
+     "rev": "049ee6efc26ad8919ff497ef1906878d02c2ff80",
+     "subdir": "glibc-2.44",
      "submodules": [],
      "url": "https://sourceware.org/git/glibc.git"
     },
-    "sha256": "af972bcdea69ae15851a8ca27820553af1b5825754dfb9bea5a7dc8d316e8003"
+    "sha256": "0034ae27d1ef9f183d75857baf1f331d479a08c3a633f63b002baaca0986bd6d"
    }
   ],
   "toolchain/glibc/headers": [
    {
-    "file": "glibc-2.43-4070d808bea1c077eb7e7d52b52b91cae98205d5.tar.zst",
+    "file": "glibc-2.44-049ee6efc26ad8919ff497ef1906878d02c2ff80.tar.zst",
     "git": {
-     "rev": "4070d808bea1c077eb7e7d52b52b91cae98205d5",
-     "subdir": "glibc-2.43",
+     "rev": "049ee6efc26ad8919ff497ef1906878d02c2ff80",
+     "subdir": "glibc-2.44",
      "submodules": [],
      "url": "https://sourceware.org/git/glibc.git"
     },
-    "sha256": "af972bcdea69ae15851a8ca27820553af1b5825754dfb9bea5a7dc8d316e8003"
+    "sha256": "0034ae27d1ef9f183d75857baf1f331d479a08c3a633f63b002baaca0986bd6d"
    }
   ],
   "toolchain/kernel-headers": [
    {
-    "file": "linux-6.18.60.tar.xz",
-    "sha256": "3c2f44ef6acc021a7ad444d9a2e6ec1ef488ff09368793d0004a6080f69d621e",
+    "file": "linux-6.18.66.tar.xz",
+    "sha256": "ec20b4abccab56c0656ae93aa869d650b3436edb6a88cf557b66fb44911811a9",
     "urls": [
-     "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.18.60.tar.xz",
-     "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.18.60.tar.xz",
-     "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.60.tar.xz",
-     "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/linux-6.18.60.tar.xz",
-     "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/linux-6.18.60.tar.xz",
-     "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.18.60/linux-6.18.60.tar.xz",
-     "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.18.60/linux-6.18.60.tar.xz",
-     "https://cdn.kernel.org/pub/linux/kernel/v6.x/longterm/v6.18.60/linux-6.18.60.tar.xz",
-     "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/longterm/v6.18.60/linux-6.18.60.tar.xz",
-     "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/longterm/v6.18.60/linux-6.18.60.tar.xz"
+     "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.18.66.tar.xz",
+     "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.18.66.tar.xz",
+     "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.xz",
+     "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/linux-6.18.66.tar.xz",
+     "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.xz",
+     "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.18.66/linux-6.18.66.tar.xz",
+     "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.18.66/linux-6.18.66.tar.xz",
+     "https://cdn.kernel.org/pub/linux/kernel/v6.x/longterm/v6.18.66/linux-6.18.66.tar.xz",
+     "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/longterm/v6.18.66/linux-6.18.66.tar.xz",
+     "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/longterm/v6.18.66/linux-6.18.66.tar.xz"
     ]
    }
   ],
@@ -22866,14 +22861,14 @@
   ],
   "tools/firmware-utils": [
    {
-    "file": "firmware-utils-2026.10.12~0179ab1e.tar.zst",
+    "file": "firmware-utils-2026.12.07~97cc2ff9.tar.zst",
     "git": {
-     "rev": "0179ab1e367f756ac108a485f26585661d4c528c",
-     "subdir": "firmware-utils-2026.10.12~0179ab1e",
+     "rev": "97cc2ff9c306630cbb45772c7faa4c01ea4bee18",
+     "subdir": "firmware-utils-2026.12.07~97cc2ff9",
      "submodules": [],
      "url": "https://git.openwrt.org/project/firmware-utils.git"
     },
-    "sha256": "d520b1974ff20bf4ea599f27c757ff31a5dc34e68aa82e63a33d04efc7439f46"
+    "sha256": "1ad8be0089c762c0fe56e5d865cc783d00e19256978e345306e890c471fced82"
    }
   ],
   "tools/flex": [
@@ -22964,10 +22959,10 @@
   ],
   "tools/libdeflate": [
    {
-    "file": "libdeflate-1.26.tar.gz",
-    "sha256": "125856d4656e0feab660f94842f835923410c9281fedbcee64598c918da42b5a",
+    "file": "libdeflate-1.27.tar.gz",
+    "sha256": "fd87458fadf2cbac51d66762c81f41ed7c7a2bb42047f3c4e6cb74675bae9c72",
     "urls": [
-     "https://github.com/ebiggers/libdeflate/releases/download/v1.26/libdeflate-1.26.tar.gz"
+     "https://github.com/ebiggers/libdeflate/releases/download/v1.27/libdeflate-1.27.tar.gz"
     ]
    }
   ],
@@ -23410,12 +23405,12 @@
   ],
   "tools/xz": [
    {
-    "file": "xz-5.8.4.tar.bz2",
-    "sha256": "3340ae48f88665abc78d71dc43446fb3f7e70b48fd59844ac0e14958cef6e00b",
+    "file": "xz-5.8.5.tar.bz2",
+    "sha256": "68510a9bfaf7ab6b76d2020dcbe1500d8d242b2f5fcb1402e18d31e3b8b58273",
     "urls": [
-     "https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.bz2",
-     "https://downloads.sourceforge.net/lzmautils/xz-5.8.4.tar.bz2",
-     "https://tukaani.org/xz/xz-5.8.4.tar.bz2"
+     "https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.bz2",
+     "https://downloads.sourceforge.net/lzmautils/xz-5.8.5.tar.bz2",
+     "https://tukaani.org/xz/xz-5.8.5.tar.bz2"
     ]
    }
   ],
@@ -23460,20 +23455,20 @@
   ]
  },
  "kernel": {
-  "6.18.60": {
-   "file": "linux-6.18.60.tar.xz",
-   "sha256": "3c2f44ef6acc021a7ad444d9a2e6ec1ef488ff09368793d0004a6080f69d621e",
+  "6.18.66": {
+   "file": "linux-6.18.66.tar.xz",
+   "sha256": "ec20b4abccab56c0656ae93aa869d650b3436edb6a88cf557b66fb44911811a9",
    "urls": [
-    "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.18.60.tar.xz",
-    "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.18.60.tar.xz",
-    "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.60.tar.xz",
-    "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/linux-6.18.60.tar.xz",
-    "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/linux-6.18.60.tar.xz",
-    "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.18.60/linux-6.18.60.tar.xz",
-    "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.18.60/linux-6.18.60.tar.xz",
-    "https://cdn.kernel.org/pub/linux/kernel/v6.x/longterm/v6.18.60/linux-6.18.60.tar.xz",
-    "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/longterm/v6.18.60/linux-6.18.60.tar.xz",
-    "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/longterm/v6.18.60/linux-6.18.60.tar.xz"
+    "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.18.66.tar.xz",
+    "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.18.66.tar.xz",
+    "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.xz",
+    "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/linux-6.18.66.tar.xz",
+    "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.xz",
+    "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.18.66/linux-6.18.66.tar.xz",
+    "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.18.66/linux-6.18.66.tar.xz",
+    "https://cdn.kernel.org/pub/linux/kernel/v6.x/longterm/v6.18.66/linux-6.18.66.tar.xz",
+    "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/longterm/v6.18.66/linux-6.18.66.tar.xz",
+    "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/longterm/v6.18.66/linux-6.18.66.tar.xz"
    ]
   }
  },
@@ -23486,5 +23481,5 @@
   "https://sources.openwrt.org",
   "https://mirror2.openwrt.org/sources"
  ],
- "revision": "r43521-de13f504a2b8"
+ "revision": "r43928-aea2f22457dd"
 }

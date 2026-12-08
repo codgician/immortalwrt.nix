@@ -62,7 +62,7 @@
     }
   ],
   "packageVersions": {
-    "baseFilesRelease": "1954",
+    "baseFilesRelease": "1958",
     "luci": {
       "feeds/luci/applications/luci-app-3cat": {
         "po": "25.165.47678~2fcc26e",
@@ -974,16 +974,16 @@
       }
     }
   },
-  "revision": "r38373-7e9c221aed5a",
+  "revision": "r38424-4cf71fbc6361",
   "src": {
     "fetch": {
-      "narHash": "sha256-kVePp4ZEDQHdZOrCzgFjCOf6JBeR6gyiqS+8cFD5ofs=",
+      "narHash": "sha256-by07Rfr+YSnyT4hDJGZqTBIYPS/SHhNukipWztUlPBM=",
       "owner": "immortalwrt",
       "repo": "immortalwrt",
-      "rev": "7e9c221aed5a738a24d2665dc80184a84c9ec595",
+      "rev": "4cf71fbc63611efdfb7f1bf78c2c2b741ea175ce",
       "type": "github"
     },
-    "lastModified": 1796280530,
+    "lastModified": 1796695514,
     "ref": "openwrt-25.12"
   },
   "version": "25.12-SNAPSHOT"
