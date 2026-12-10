@@ -2,10 +2,10 @@
   "feeds": [
     {
       "fetch": {
-        "narHash": "sha256-vyurG0pvBL8qvABiTYN6Fv0mOE7hzUV7b+RaOjg2Kco=",
+        "narHash": "sha256-wOVYpyks+ftKdN2/yaoskdKkw5dljAZqOS+L0vKjuCg=",
         "owner": "immortalwrt",
         "repo": "packages",
-        "rev": "3f37537ae8f410bd300852330a0e540d71c70a95",
+        "rev": "549197cb3be7e3c6ebd9bed6fe3723bdb8ab5e7e",
         "type": "github"
       },
       "name": "packages",
@@ -974,16 +974,16 @@
       }
     }
   },
-  "revision": "r38424-4cf71fbc6361",
+  "revision": "r38441-718b8893212c",
   "src": {
     "fetch": {
-      "narHash": "sha256-by07Rfr+YSnyT4hDJGZqTBIYPS/SHhNukipWztUlPBM=",
+      "narHash": "sha256-xg4WWX7PGJCB8BA31lo9xyv4/AjEBUQL8zLkQVyJlUY=",
       "owner": "immortalwrt",
       "repo": "immortalwrt",
-      "rev": "4cf71fbc63611efdfb7f1bf78c2c2b741ea175ce",
+      "rev": "718b8893212cf03a14e027f77668804df3d1949c",
       "type": "github"
     },
-    "lastModified": 1796695514,
+    "lastModified": 1796870303,
     "ref": "openwrt-25.12"
   },
   "version": "25.12-SNAPSHOT"

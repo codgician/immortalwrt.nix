@@ -2,10 +2,10 @@
   "feeds": [
     {
       "fetch": {
-        "narHash": "sha256-7scBeYTGubB+7s8CVINi9T2xZTMq43aCvTFvw1NbGdA=",
+        "narHash": "sha256-TRIbNJRt+RYSj4Ktvt8AqwE6NvZMzV7olA6hgFGJDhE=",
         "owner": "immortalwrt",
         "repo": "packages",
-        "rev": "0331ea84299560224a3e171eb01822cdbd481d98",
+        "rev": "aac448d2694378962936c3f2b5cb5b45b68f489f",
         "type": "github"
       },
       "name": "packages",
@@ -981,16 +981,16 @@
       }
     }
   },
-  "revision": "r43928-aea2f22457dd",
+  "revision": "r44150-3fa0682adfb7",
   "src": {
     "fetch": {
-      "narHash": "sha256-/oJctW3NxPIqgsiPSX8AUD7Uq35dN28tZY5SIIfNUgo=",
+      "narHash": "sha256-ACZfqcgjCkUqfztq5zRPZgnIN8u9DxxHhK3pM5xIH6Q=",
       "owner": "immortalwrt",
       "repo": "immortalwrt",
-      "rev": "aea2f22457dddef7af401bf81397af40d66d53fa",
+      "rev": "3fa0682adfb7909da58c5e5431b56f884b7575a0",
       "type": "github"
     },
-    "lastModified": 1796714293,
+    "lastModified": 1796870743,
     "ref": "master"
   },
   "version": "SNAPSHOT"

@@ -668,11 +668,11 @@
   ],
   "feeds/packages/kernel/ovpn-dco": [
    {
-    "file": "ovpn-backports-7.3.0.2026100801.tar.gz",
-    "sha256": "6edfd684c0339f605820eb52c808b948624ff2bcf4733d24ab97c8ea188931b8",
+    "file": "ovpn-backports-7.3.0.2026111400.tar.gz",
+    "sha256": "8e7e719d7f24c841722420133a218ab763250a8cc24945159c67f58d8b4afb67",
     "urls": [
-     "https://build.openvpn.net/downloads/releases/ovpn-backports-7.3.0.2026100801.tar.gz",
-     "https://swupdate.openvpn.net/community/releases/ovpn-backports-7.3.0.2026100801.tar.gz"
+     "https://build.openvpn.net/downloads/releases/ovpn-backports-7.3.0.2026111400.tar.gz",
+     "https://swupdate.openvpn.net/community/releases/ovpn-backports-7.3.0.2026111400.tar.gz"
     ]
    }
   ],
@@ -2811,10 +2811,10 @@
   ],
   "feeds/packages/lang/perl": [
    {
-    "file": "perl-5.40.0.tar.gz",
-    "sha256": "c740348f357396327a9795d3e8323bafd0fe8a5c7835fc1cbaba0cc8dfe7161f",
+    "file": "perl-5.40.5.tar.gz",
+    "sha256": "09d926ae2d1b277c3bce62054c41da47c981380d719c41cf980b67945cc581ed",
     "urls": [
-     "https://www.cpan.org/src/5.0/perl-5.40.0.tar.gz"
+     "https://www.cpan.org/src/5.0/perl-5.40.5.tar.gz"
     ]
    }
   ],
@@ -3498,10 +3498,10 @@
   ],
   "feeds/packages/lang/python/django": [
    {
-    "file": "django-6.0.7.tar.gz",
-    "sha256": "2998503fc083124fb58037084bfa00de323c7c743f05f1b4284e77bff0ab8890",
+    "file": "django-6.0.11.tar.gz",
+    "sha256": "54959d52de552eca94266c7d1ca5eff780245457432b0e8c4b26d43637bbc04e",
     "urls": [
-     "https://files.pythonhosted.org/packages/source/d/django/django-6.0.7.tar.gz"
+     "https://files.pythonhosted.org/packages/source/d/django/django-6.0.11.tar.gz"
     ]
    }
   ],
@@ -5409,10 +5409,10 @@
   ],
   "feeds/packages/lang/rust": [
    {
-    "file": "rustc-1.96.0-src.tar.xz",
-    "sha256": "b99ce16cdf0ecfc761b585ac84d131b46733465a02f8ecd0ff2de9713c62ee09",
+    "file": "rustc-1.96.1-src.tar.xz",
+    "sha256": "77a6ff3003a4ad0cb00697b043c879e3e1a15d945b1a1f63818903bfc3fa8b98",
     "urls": [
-     "https://static.rust-lang.org/dist/rustc-1.96.0-src.tar.xz"
+     "https://static.rust-lang.org/dist/rustc-1.96.1-src.tar.xz"
     ]
    }
   ],
@@ -8010,12 +8010,12 @@
   ],
   "feeds/packages/libs/postgresql": [
    {
-    "file": "postgresql-17.5.tar.bz2",
-    "sha256": "fcb7ab38e23b264d1902cb25e6adafb4525a6ebcbd015434aeef9eda80f528d8",
+    "file": "postgresql-17.12.tar.bz2",
+    "sha256": "9cf136a703d8ee2f83465c43be4e9e8e7930c82b0bfba13be7e2537be769ac55",
     "urls": [
-     "https://ftp.postgresql.org/pub/source/v17.5/postgresql-17.5.tar.bz2",
-     "http://ftp.postgresql.org/pub/source/v17.5/postgresql-17.5.tar.bz2",
-     "ftp://ftp.postgresql.org/pub/source/v17.5/postgresql-17.5.tar.bz2"
+     "https://ftp.postgresql.org/pub/source/v17.12/postgresql-17.12.tar.bz2",
+     "http://ftp.postgresql.org/pub/source/v17.12/postgresql-17.12.tar.bz2",
+     "ftp://ftp.postgresql.org/pub/source/v17.12/postgresql-17.12.tar.bz2"
     ]
    }
   ],
@@ -8931,10 +8931,10 @@
   ],
   "feeds/packages/multimedia/yt-dlp": [
    {
-    "file": "yt_dlp-2026.10.21.tar.gz",
-    "sha256": "cbf748d7d17cd37647c4b9f07b6c25f24384bfd4361407ee5ec519e753d22539",
+    "file": "yt_dlp-2026.11.23.tar.gz",
+    "sha256": "1db83772a8de7855a2dab551a94d7f617c88629dfdf506531c06b369b47f88a4",
     "urls": [
-     "https://files.pythonhosted.org/packages/source/y/yt-dlp/yt_dlp-2026.10.21.tar.gz"
+     "https://files.pythonhosted.org/packages/source/y/yt-dlp/yt_dlp-2026.11.23.tar.gz"
     ]
    }
   ],
@@ -8985,17 +8985,17 @@
   ],
   "feeds/packages/net/adguardhome": [
    {
-    "file": "adguardhome-1.0.0.tar.gz",
-    "sha256": "fb7b67a40bcd81063cf0f7fbc5c27cd5ae71cc6434a4b5342885ebb3e51586d6",
+    "file": "adguardhome-1.0.1.tar.gz",
+    "sha256": "4ebc7855bef72880b2aeb0fd0334dc9453160315e2703d218a2f9734986013aa",
     "urls": [
-     "https://codeload.github.com/AdguardTeam/AdGuardHome/tar.gz/v1.0.0?/adguardhome-1.0.0.tar.gz"
+     "https://codeload.github.com/AdguardTeam/AdGuardHome/tar.gz/v1.0.1?/adguardhome-1.0.1.tar.gz"
     ]
    },
    {
-    "file": "adguardhome-frontend-1.0.0.tar.gz",
-    "sha256": "70537426c7438ccce1f0997843676042bd01a7fa09cd5cd1a464bcb9e65152c5",
+    "file": "adguardhome-frontend-1.0.1.tar.gz",
+    "sha256": "b17b684eb57289455c620164f8734b06546e01f52424c3709ee6cf9656edddc9",
     "urls": [
-     "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.0/AdGuardHome_frontend.tar.gz"
+     "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.1/AdGuardHome_frontend.tar.gz"
     ]
    }
   ],
@@ -9417,10 +9417,10 @@
   ],
   "feeds/packages/net/cloudflared": [
    {
-    "file": "cloudflared-2026.10.6.tar.gz",
-    "sha256": "eb4d6b02b017cd3e49676934f14fe3025cebb07f9f272cd60dd790a2d812b90b",
+    "file": "cloudflared-2026.12.0.tar.gz",
+    "sha256": "9fc06845ea8ca992ecdfb08874253a38020bb978693b4446822f8f004d19547f",
     "urls": [
-     "https://codeload.github.com/cloudflare/cloudflared/tar.gz/2026.10.6?/cloudflared-2026.10.6.tar.gz"
+     "https://codeload.github.com/cloudflare/cloudflared/tar.gz/2026.12.0?/cloudflared-2026.12.0.tar.gz"
     ]
    }
   ],
@@ -9507,10 +9507,10 @@
   ],
   "feeds/packages/net/csshnpd": [
    {
-    "file": "csshnpd-c1.1.1.tar.gz",
-    "sha256": "5535badb78cd26607945ec5ee0f4c6db0fee595e2ae6f2cd4996da164d682665",
+    "file": "csshnpd-c1.2.1.tar.gz",
+    "sha256": "c8c57485e73b9f9a5a77c918eb7979eb44c5803c911c7885f3a7446ab282996a",
     "urls": [
-     "https://github.com/atsign-foundation/noports/releases/download/c1.1.1/csshnpd-c1.1.1.tar.gz"
+     "https://github.com/atsign-foundation/noports/releases/download/c1.2.1/csshnpd-c1.2.1.tar.gz"
     ]
    }
   ],
@@ -9716,10 +9716,10 @@
   ],
   "feeds/packages/net/dnsdist": [
    {
-    "file": "dnsdist-2.0.11.tar.xz",
-    "sha256": "d042f48994336efff196abd042fb80cd30dbdcf504e0df73430cfb5ca02b5922",
+    "file": "dnsdist-2.0.12.tar.xz",
+    "sha256": "160c6014b9333e8cb335be8c699dffd29f47e74c077c7794ee91fedb31be7148",
     "urls": [
-     "https://downloads.powerdns.com/releases/dnsdist-2.0.11.tar.xz"
+     "https://downloads.powerdns.com/releases/dnsdist-2.0.12.tar.xz"
     ]
    }
   ],
@@ -10130,10 +10130,10 @@
   ],
   "feeds/packages/net/haproxy": [
    {
-    "file": "haproxy-3.2.21.tar.gz",
-    "sha256": "0cb8818a26c5f888e0cb1c40f1b3acb9fb952527d1733f769ce688fedd680339",
+    "file": "haproxy-3.2.28.tar.gz",
+    "sha256": "56d08f65cfa756e95e8b64b76e28bdd5163c52d8a633dfa6a553f641e575698e",
     "urls": [
-     "https://www.haproxy.org/download/3.2/src/haproxy-3.2.21.tar.gz"
+     "https://www.haproxy.org/download/3.2/src/haproxy-3.2.28.tar.gz"
     ]
    }
   ],
@@ -11403,14 +11403,14 @@
   ],
   "feeds/packages/net/openthread-br": [
    {
-    "file": "openthread-br-2025.06.12~2f3c799c.tar.zst",
+    "file": "openthread-br-2026.10.0.tar.zst",
     "git": {
-     "rev": "2f3c799c7463c8f674754e65c53f78bc0bbcbd58",
-     "subdir": "openthread-br-2025.06.12~2f3c799c",
+     "rev": "v2026.10.0",
+     "subdir": "openthread-br-2026.10.0",
      "submodules": [],
      "url": "https://github.com/openthread/ot-br-posix.git"
     },
-    "sha256": "fae1c7c88102f88bac32f8ee25e044b9a8781eef6b9acef39388e1e11a44a195"
+    "sha256": "6f6d065f304e9a30de85c012cc0e075ec542183c4713b677d43b393c74e01693"
    }
   ],
   "feeds/packages/net/opentracker": [
@@ -11427,11 +11427,11 @@
   ],
   "feeds/packages/net/openvpn": [
    {
-    "file": "openvpn-2.7.8.tar.gz",
-    "sha256": "c070d1d2440b5a6fca6c2c68645c98cd492116ac36ef4f0946177115532c8e36",
+    "file": "openvpn-2.7.10.tar.gz",
+    "sha256": "0584613ade97a5ab67bf3e7b99feaaf6a70d50f8a2600a66cc32ed2458d64d63",
     "urls": [
-     "https://build.openvpn.net/downloads/releases/openvpn-2.7.8.tar.gz",
-     "https://swupdate.openvpn.net/community/releases/openvpn-2.7.8.tar.gz"
+     "https://build.openvpn.net/downloads/releases/openvpn-2.7.10.tar.gz",
+     "https://swupdate.openvpn.net/community/releases/openvpn-2.7.10.tar.gz"
     ]
    }
   ],
@@ -11521,10 +11521,10 @@
   ],
   "feeds/packages/net/pdns": [
    {
-    "file": "pdns-4.9.17.tar.bz2",
-    "sha256": "fa20c27d754b026cb4c5c9b51c2da0d940b82a50f93f9366016b0ce9cc526a04",
+    "file": "pdns-4.9.20.tar.bz2",
+    "sha256": "54b4b31aa60a3fe913e786c62a4cb19399b398ac4c2a48e1faa748d16563a499",
     "urls": [
-     "https://downloads.powerdns.com/releases/pdns-4.9.17.tar.bz2"
+     "https://downloads.powerdns.com/releases/pdns-4.9.20.tar.bz2"
     ]
    }
   ],
@@ -12076,10 +12076,10 @@
   ],
   "feeds/packages/net/smartdns": [
    {
-    "file": "smartdns-48.4.tar.gz",
-    "sha256": "b07abba99e921f262ba47588e12f5b36dd849f79c0145542440eb6b7eed80553",
+    "file": "smartdns-48.5.tar.gz",
+    "sha256": "6ee3ad6fbf6da63d0fb160dfca649b81c107d93e0658e758495696f0cbaf2216",
     "urls": [
-     "https://codeload.github.com/pymumu/smartdns/tar.gz/Release48.4?/smartdns-48.4.tar.gz"
+     "https://codeload.github.com/pymumu/smartdns/tar.gz/Release48.5?/smartdns-48.5.tar.gz"
     ]
    },
    {
@@ -12372,10 +12372,10 @@
   ],
   "feeds/packages/net/tailscale": [
    {
-    "file": "tailscale-1.104.1.tar.gz",
-    "sha256": "bf868b2b1a46b9485d55bcda12c2d7573279ce4474bc6d607f42f1495db36ed8",
+    "file": "tailscale-1.106.4.tar.gz",
+    "sha256": "6bfa4ff98d97323bce5d6628b02263f6aa01ca9e956bcea1483ac8f68165a66b",
     "urls": [
-     "https://codeload.github.com/tailscale/tailscale/tar.gz/v1.104.1?/tailscale-1.104.1.tar.gz"
+     "https://codeload.github.com/tailscale/tailscale/tar.gz/v1.106.4?/tailscale-1.106.4.tar.gz"
     ]
    }
   ],
@@ -12510,11 +12510,11 @@
   ],
   "feeds/packages/net/tor": [
    {
-    "file": "tor-0.4.9.13.tar.gz",
-    "sha256": "5e748d3272cdf44a7d7741173f371c8def3d96eecb77e93c89c50663ce9cc792",
+    "file": "tor-0.4.9.18.tar.gz",
+    "sha256": "d40321e3b9fadd8783e2c9d1606586592f2c65184b1c6e81d1fbe3fd586cdc59",
     "urls": [
-     "https://dist.torproject.org/tor-0.4.9.13.tar.gz",
-     "https://archive.torproject.org/tor-package-archive/tor-0.4.9.13.tar.gz"
+     "https://dist.torproject.org/tor-0.4.9.18.tar.gz",
+     "https://archive.torproject.org/tor-package-archive/tor-0.4.9.18.tar.gz"
     ]
    }
   ],
@@ -12740,14 +12740,14 @@
   ],
   "feeds/packages/net/uspot": [
    {
-    "file": "uspot-2026.06.30~87080bfa.tar.zst",
+    "file": "uspot-2026.11.29~df273ded.tar.zst",
     "git": {
-     "rev": "87080bfa0dae7843c6be8383f619e444928bc92a",
-     "subdir": "uspot-2026.06.30~87080bfa",
+     "rev": "df273ded551843d86b974081b4c34e6bf60a77a7",
+     "subdir": "uspot-2026.11.29~df273ded",
      "submodules": [],
      "url": "https://github.com/f00b4r0/uspot.git"
     },
-    "sha256": "43b04e98232fe7eafd550faf9a8999771ac07295bcb4be0e1148b610612cbbe8"
+    "sha256": "e1c9063cdd04055e897324dd18632148d2078f89b603a99595cffdaae6d434f2"
    }
   ],
   "feeds/packages/net/usteer": [
@@ -12897,10 +12897,10 @@
   ],
   "feeds/packages/net/weechat": [
    {
-    "file": "weechat-4.10.4.tar.xz",
-    "sha256": "9b67a869330f34498f08dcab49edc1c54e9a8af136188d30d5ed1fb8257106da",
+    "file": "weechat-4.10.5.tar.xz",
+    "sha256": "1ad22c0ede147d952cf9eaa35a61c2327b05fb3d90b295234392559cb2f866ad",
     "urls": [
-     "https://weechat.org/files/src/weechat-4.10.4.tar.xz"
+     "https://weechat.org/files/src/weechat-4.10.5.tar.xz"
     ]
    }
   ],
@@ -14774,10 +14774,10 @@
   ],
   "feeds/packages/utils/kitty-terminfo": [
    {
-    "file": "kitty-0.35.2.tar.gz",
-    "sha256": "35ecf63999a056ff691abab94a6f82328f4e432c8e229a69d02c25466be4398f",
+    "file": "kitty-0.51.1.tar.gz",
+    "sha256": "034b3d312eb7e25cec304c9c4b1d1c871ad2c8373ae37b635c7938df17843c28",
     "urls": [
-     "https://codeload.github.com/kovidgoyal/kitty/tar.gz/v0.35.2?/kitty-0.35.2.tar.gz"
+     "https://codeload.github.com/kovidgoyal/kitty/tar.gz/v0.51.1?/kitty-0.51.1.tar.gz"
     ]
    }
   ],
@@ -15384,14 +15384,14 @@
   ],
   "feeds/packages/utils/owut": [
    {
-    "file": "owut-2026.11.08~55ed17f8.tar.zst",
+    "file": "owut-2026.11.26~66b7fee4.tar.zst",
     "git": {
-     "rev": "55ed17f8199719ad4c4f3ff6881b5648fae1f612",
-     "subdir": "owut-2026.11.08~55ed17f8",
+     "rev": "66b7fee49882efaa5fcdef6f7ada70d9adec23e3",
+     "subdir": "owut-2026.11.26~66b7fee4",
      "submodules": [],
      "url": "https://github.com/efahl/owut.git"
     },
-    "sha256": "62564f503624e3cbbcfc5f6777c4a834f84594573c963bbdc4dd3b8c29bdb6e5"
+    "sha256": "8e2f904d5a9b79466c2fbb95371ba60fe3897ceeb4878851b184e804618a50e6"
    }
   ],
   "feeds/packages/utils/parted": [
@@ -16212,10 +16212,10 @@
   ],
   "feeds/packages/utils/telegraf": [
    {
-    "file": "telegraf-1.40.3.tar.gz",
-    "sha256": "27bfeaf8c56cbcffc289065623ff7e3b0ff9e48c1d9c00e2278ed453900a0e66",
+    "file": "telegraf-1.40.4.tar.gz",
+    "sha256": "1770b4eba7e3e7885928c29b7aa09fb438ba2f1e1b4ababf2411ae50b2e8c537",
     "urls": [
-     "https://codeload.github.com/influxdata/telegraf/tar.gz/v1.40.3?/telegraf-1.40.3.tar.gz"
+     "https://codeload.github.com/influxdata/telegraf/tar.gz/v1.40.4?/telegraf-1.40.4.tar.gz"
     ]
    }
   ],
@@ -16328,10 +16328,10 @@
   ],
   "feeds/packages/utils/tree": [
    {
-    "file": "tree-2.2.1.tar.gz",
-    "sha256": "5caddcbca805131ff590b126d3218019882e4ca10bc9eb490bba51c05b9b3b75",
+    "file": "tree-2.3.1.tar.gz",
+    "sha256": "621ff2b4faf214d7023143f6f9d496117c7c75131927837750b904140aff48a1",
     "urls": [
-     "https://codeload.github.com/Old-Man-Programmer/tree/tar.gz/2.2.1?/tree-2.2.1.tar.gz"
+     "https://codeload.github.com/Old-Man-Programmer/tree/tar.gz/2.3.1?/tree-2.3.1.tar.gz"
     ]
    }
   ],
@@ -16520,11 +16520,11 @@
   ],
   "feeds/packages/utils/xz": [
    {
-    "file": "xz-5.8.3.tar.bz2",
-    "sha256": "33bf69c0d6c698e83a68f77e6c1f465778e418ca0b3d59860d3ab446f4ac99a6",
+    "file": "xz-5.8.5.tar.bz2",
+    "sha256": "68510a9bfaf7ab6b76d2020dcbe1500d8d242b2f5fcb1402e18d31e3b8b58273",
     "urls": [
-     "https://github.com/tukaani-project/xz/releases/download/v5.8.3/xz-5.8.3.tar.bz2",
-     "https://downloads.sourceforge.net/lzmautils/xz-5.8.3.tar.bz2"
+     "https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.bz2",
+     "https://downloads.sourceforge.net/lzmautils/xz-5.8.5.tar.bz2"
     ]
    }
   ],
@@ -18859,25 +18859,25 @@
   ],
   "package/kernel/bpf-headers": [
    {
-    "file": "linux-6.12.120.tar.xz",
-    "sha256": "00cef364529fbbb19aa0b69b28292af615d60d395caff411c76c753e3292ac24",
+    "file": "linux-6.12.121.tar.xz",
+    "sha256": "7b2d2012e6ec4014dd5c4762100e110bc48ee03852ca687afde8a21e85d62608",
     "urls": [
-     "https://mirror.iscas.ac.cn/kernel.org/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-     "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-     "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-     "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-     "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-     "http://ftp.nara.wide.ad.jp/pub/kernel.org/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-     "http://www.ring.gr.jp/archives/linux/kernel.org/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-     "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-     "https://mirror.iscas.ac.cn/kernel.org/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz",
-     "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz",
-     "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz",
-     "https://cdn.kernel.org/pub/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz",
-     "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz",
-     "http://ftp.nara.wide.ad.jp/pub/kernel.org/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz",
-     "http://www.ring.gr.jp/archives/linux/kernel.org/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz",
-     "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz"
+     "https://mirror.iscas.ac.cn/kernel.org/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+     "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+     "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+     "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+     "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+     "http://ftp.nara.wide.ad.jp/pub/kernel.org/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+     "http://www.ring.gr.jp/archives/linux/kernel.org/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+     "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+     "https://mirror.iscas.ac.cn/kernel.org/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz",
+     "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz",
+     "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz",
+     "https://cdn.kernel.org/pub/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz",
+     "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz",
+     "http://ftp.nara.wide.ad.jp/pub/kernel.org/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz",
+     "http://www.ring.gr.jp/archives/linux/kernel.org/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz",
+     "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz"
     ]
    }
   ],
@@ -18996,10 +18996,10 @@
   ],
   "package/kernel/mac80211": [
    {
-    "file": "backports-6.18.55.tar.zst",
-    "sha256": "ca3666d1b89a0399747fb9b9fd7b0a4d0a1568548198d800acaf7ca0e8659979",
+    "file": "backports-6.18.67.tar.zst",
+    "sha256": "6c73e62e94ac5c8fcf3c7494a3692744cc4dd3dfe8da2a22539639ef7f39c70e",
     "urls": [
-     "https://github.com/openwrt/backports/releases/download/backports-v6.18.55/backports-6.18.55.tar.zst"
+     "https://github.com/openwrt/backports/releases/download/backports-v6.18.67/backports-6.18.67.tar.zst"
     ]
    },
    {
@@ -20945,25 +20945,25 @@
   ],
   "toolchain/kernel-headers": [
    {
-    "file": "linux-6.12.120.tar.xz",
-    "sha256": "00cef364529fbbb19aa0b69b28292af615d60d395caff411c76c753e3292ac24",
+    "file": "linux-6.12.121.tar.xz",
+    "sha256": "7b2d2012e6ec4014dd5c4762100e110bc48ee03852ca687afde8a21e85d62608",
     "urls": [
-     "https://mirror.iscas.ac.cn/kernel.org/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-     "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-     "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-     "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-     "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-     "http://ftp.nara.wide.ad.jp/pub/kernel.org/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-     "http://www.ring.gr.jp/archives/linux/kernel.org/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-     "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-     "https://mirror.iscas.ac.cn/kernel.org/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz",
-     "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz",
-     "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz",
-     "https://cdn.kernel.org/pub/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz",
-     "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz",
-     "http://ftp.nara.wide.ad.jp/pub/kernel.org/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz",
-     "http://www.ring.gr.jp/archives/linux/kernel.org/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz",
-     "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz"
+     "https://mirror.iscas.ac.cn/kernel.org/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+     "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+     "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+     "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+     "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+     "http://ftp.nara.wide.ad.jp/pub/kernel.org/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+     "http://www.ring.gr.jp/archives/linux/kernel.org/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+     "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+     "https://mirror.iscas.ac.cn/kernel.org/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz",
+     "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz",
+     "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz",
+     "https://cdn.kernel.org/pub/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz",
+     "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz",
+     "http://ftp.nara.wide.ad.jp/pub/kernel.org/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz",
+     "http://www.ring.gr.jp/archives/linux/kernel.org/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz",
+     "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz"
     ]
    }
   ],
@@ -21320,14 +21320,14 @@
   ],
   "tools/firmware-utils": [
    {
-    "file": "firmware-utils-2026.03.05~6a87eaf4.tar.zst",
+    "file": "firmware-utils-2026.12.07~97cc2ff9.tar.zst",
     "git": {
-     "rev": "6a87eaf434cb89d4eba0b811a4b5d158fd9c519f",
-     "subdir": "firmware-utils-2026.03.05~6a87eaf4",
+     "rev": "97cc2ff9c306630cbb45772c7faa4c01ea4bee18",
+     "subdir": "firmware-utils-2026.12.07~97cc2ff9",
      "submodules": [],
      "url": "https://git.openwrt.org/project/firmware-utils.git"
     },
-    "sha256": "b40d6b02dc896359e413dd2ae9d0d616b5c1270dd1eb825b317d27fa531582e2"
+    "sha256": "1ad8be0089c762c0fe56e5d865cc783d00e19256978e345306e890c471fced82"
    }
   ],
   "tools/flex": [
@@ -21902,26 +21902,26 @@
   ]
  },
  "kernel": {
-  "6.12.120": {
-   "file": "linux-6.12.120.tar.xz",
-   "sha256": "00cef364529fbbb19aa0b69b28292af615d60d395caff411c76c753e3292ac24",
+  "6.12.121": {
+   "file": "linux-6.12.121.tar.xz",
+   "sha256": "7b2d2012e6ec4014dd5c4762100e110bc48ee03852ca687afde8a21e85d62608",
    "urls": [
-    "https://mirror.iscas.ac.cn/kernel.org/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-    "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-    "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-    "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-    "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-    "http://ftp.nara.wide.ad.jp/pub/kernel.org/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-    "http://www.ring.gr.jp/archives/linux/kernel.org/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-    "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/linux-6.12.120.tar.xz",
-    "https://mirror.iscas.ac.cn/kernel.org/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz",
-    "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz",
-    "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz",
-    "https://cdn.kernel.org/pub/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz",
-    "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz",
-    "http://ftp.nara.wide.ad.jp/pub/kernel.org/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz",
-    "http://www.ring.gr.jp/archives/linux/kernel.org/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz",
-    "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/longterm/v6.12.120/linux-6.12.120.tar.xz"
+    "https://mirror.iscas.ac.cn/kernel.org/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+    "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+    "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+    "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+    "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+    "http://ftp.nara.wide.ad.jp/pub/kernel.org/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+    "http://www.ring.gr.jp/archives/linux/kernel.org/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+    "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/linux-6.12.121.tar.xz",
+    "https://mirror.iscas.ac.cn/kernel.org/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz",
+    "https://mirrors.ustc.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz",
+    "https://mirror.nju.edu.cn/kernel.org/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz",
+    "https://cdn.kernel.org/pub/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz",
+    "https://mirrors.mit.edu/kernel/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz",
+    "http://ftp.nara.wide.ad.jp/pub/kernel.org/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz",
+    "http://www.ring.gr.jp/archives/linux/kernel.org/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz",
+    "https://www.mirrorservice.org/sites/ftp.kernel.org/pub/linux/kernel/v6.x/longterm/v6.12.121/linux-6.12.121.tar.xz"
    ]
   }
  },
@@ -21934,5 +21934,5 @@
   "https://sources.openwrt.org",
   "https://mirror2.openwrt.org/sources"
  ],
- "revision": "r38424-4cf71fbc6361"
+ "revision": "r38441-718b8893212c"
 }
