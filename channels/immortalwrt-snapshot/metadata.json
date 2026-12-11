@@ -1,5 +1,5 @@
 {
-  "revision": "r44150-3fa0682adfb7",
+  "revision": "r44151-fd1d588c8662",
   "configSelects": [
     {"packages": ["grub2", "grub2-bios-setup", "grub2-efi", "grub2-efi-arm", "grub2-efi-loongarch64", "kmod-fs-vfat"], "targets": ["TARGET_armsr", "TARGET_loongarch64", "TARGET_x86"]},
     {"packages": ["grub2", "grub2-bios-setup"], "targets": ["TARGET_x86"]},

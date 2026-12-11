@@ -981,16 +981,16 @@
       }
     }
   },
-  "revision": "r44150-3fa0682adfb7",
+  "revision": "r44151-fd1d588c8662",
   "src": {
     "fetch": {
-      "narHash": "sha256-ACZfqcgjCkUqfztq5zRPZgnIN8u9DxxHhK3pM5xIH6Q=",
+      "narHash": "sha256-c8sSZgU8Q6HAGYA2qW9+hRfPabWg2m5D0KWqG/yYyCY=",
       "owner": "immortalwrt",
       "repo": "immortalwrt",
-      "rev": "3fa0682adfb7909da58c5e5431b56f884b7575a0",
+      "rev": "fd1d588c866204832bd7dbefd1c22add17128454",
       "type": "github"
     },
-    "lastModified": 1796870743,
+    "lastModified": 1796958700,
     "ref": "master"
   },
   "version": "SNAPSHOT"
